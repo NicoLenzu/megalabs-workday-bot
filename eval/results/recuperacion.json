@@ -1,0 +1,306 @@
+[
+  {
+    "id": "c1",
+    "perfil": "colaborador",
+    "modo": "vectorial",
+    "pregunta": "¿Cómo solicito vacaciones en Workday y qué código de ausencia tengo que elegir?",
+    "gold": "01-ausencias-colaborador.md",
+    "top": [
+      "01-ausencias-colaborador.md",
+      "01-ausencias-colaborador.md",
+      "01-ausencias-colaborador.md",
+      "01-ausencias-colaborador.md",
+      "01-ausencias-colaborador.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7871,
+    "n_fts": 0
+  },
+  {
+    "id": "c1",
+    "perfil": "colaborador",
+    "modo": "hibrido",
+    "pregunta": "¿Cómo solicito vacaciones en Workday y qué código de ausencia tengo que elegir?",
+    "gold": "01-ausencias-colaborador.md",
+    "top": [
+      "01-ausencias-colaborador.md",
+      "01-ausencias-colaborador.md",
+      "01-ausencias-colaborador.md",
+      "01-ausencias-colaborador.md",
+      "01-ausencias-colaborador.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7871,
+    "n_fts": 17
+  },
+  {
+    "id": "c2",
+    "perfil": "colaborador",
+    "modo": "vectorial",
+    "pregunta": "¿Dónde encuentro mi recibo de sueldo y cuántos meses puedo consultar?",
+    "gold": "04-compensaciones-colaborador.md",
+    "top": [
+      "04-compensaciones-colaborador.md",
+      "04-compensaciones-colaborador.md",
+      "04-compensaciones-colaborador.md",
+      "04-compensaciones-colaborador.md",
+      "04-compensaciones-colaborador.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7746,
+    "n_fts": 0
+  },
+  {
+    "id": "c2",
+    "perfil": "colaborador",
+    "modo": "hibrido",
+    "pregunta": "¿Dónde encuentro mi recibo de sueldo y cuántos meses puedo consultar?",
+    "gold": "04-compensaciones-colaborador.md",
+    "top": [
+      "04-compensaciones-colaborador.md",
+      "04-compensaciones-colaborador.md",
+      "04-compensaciones-colaborador.md",
+      "04-compensaciones-colaborador.md",
+      "04-compensaciones-colaborador.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7746,
+    "n_fts": 9
+  },
+  {
+    "id": "c3",
+    "perfil": "colaborador",
+    "modo": "vectorial",
+    "pregunta": "¿Qué hago si no estoy de acuerdo con mi evaluación de desempeño?",
+    "gold": "07-talento-todos.md",
+    "top": [
+      "07-talento-todos.md",
+      "07-talento-todos.md",
+      "07-talento-todos.md",
+      "07-talento-todos.md",
+      "07-talento-todos.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7502,
+    "n_fts": 0
+  },
+  {
+    "id": "c3",
+    "perfil": "colaborador",
+    "modo": "hibrido",
+    "pregunta": "¿Qué hago si no estoy de acuerdo con mi evaluación de desempeño?",
+    "gold": "07-talento-todos.md",
+    "top": [
+      "07-talento-todos.md",
+      "07-talento-todos.md",
+      "07-talento-todos.md",
+      "07-talento-todos.md",
+      "07-talento-todos.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7502,
+    "n_fts": 6
+  },
+  {
+    "id": "l1",
+    "perfil": "lider",
+    "modo": "vectorial",
+    "pregunta": "¿Cómo apruebo una solicitud de vacaciones de alguien de mi equipo?",
+    "gold": "02-ausencias-lider.md",
+    "top": [
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7954,
+    "n_fts": 0
+  },
+  {
+    "id": "l1",
+    "perfil": "lider",
+    "modo": "hibrido",
+    "pregunta": "¿Cómo apruebo una solicitud de vacaciones de alguien de mi equipo?",
+    "gold": "02-ausencias-lider.md",
+    "top": [
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "05-compensaciones-lider.md",
+      "02-ausencias-lider.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 4,
+    "mejor_sim": 0.7954,
+    "n_fts": 19
+  },
+  {
+    "id": "l2",
+    "perfil": "lider",
+    "modo": "vectorial",
+    "pregunta": "¿Cómo asigno un aumento en el ciclo de mérito?",
+    "gold": "05-compensaciones-lider.md",
+    "top": [
+      "05-compensaciones-lider.md",
+      "05-compensaciones-lider.md",
+      "05-compensaciones-lider.md",
+      "05-compensaciones-lider.md",
+      "05-compensaciones-lider.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.821,
+    "n_fts": 0
+  },
+  {
+    "id": "l2",
+    "perfil": "lider",
+    "modo": "hibrido",
+    "pregunta": "¿Cómo asigno un aumento en el ciclo de mérito?",
+    "gold": "05-compensaciones-lider.md",
+    "top": [
+      "05-compensaciones-lider.md",
+      "05-compensaciones-lider.md",
+      "05-compensaciones-lider.md",
+      "05-compensaciones-lider.md",
+      "05-compensaciones-lider.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.821,
+    "n_fts": 15
+  },
+  {
+    "id": "l3",
+    "perfil": "lider",
+    "modo": "vectorial",
+    "pregunta": "¿Qué pasa si no apruebo una solicitud en tres días hábiles?",
+    "gold": "02-ausencias-lider.md",
+    "top": [
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7138,
+    "n_fts": 0
+  },
+  {
+    "id": "l3",
+    "perfil": "lider",
+    "modo": "hibrido",
+    "pregunta": "¿Qué pasa si no apruebo una solicitud en tres días hábiles?",
+    "gold": "02-ausencias-lider.md",
+    "top": [
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md",
+      "02-ausencias-lider.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7138,
+    "n_fts": 9
+  },
+  {
+    "id": "p1",
+    "perfil": "partner",
+    "modo": "vectorial",
+    "pregunta": "¿Cómo configuro un plan de ausencias para Uruguay?",
+    "gold": "03-ausencias-partner.md",
+    "top": [
+      "03-ausencias-partner.md",
+      "03-ausencias-partner.md",
+      "03-ausencias-partner.md",
+      "03-ausencias-partner.md",
+      "03-ausencias-partner.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.8254,
+    "n_fts": 0
+  },
+  {
+    "id": "p1",
+    "perfil": "partner",
+    "modo": "hibrido",
+    "pregunta": "¿Cómo configuro un plan de ausencias para Uruguay?",
+    "gold": "03-ausencias-partner.md",
+    "top": [
+      "03-ausencias-partner.md",
+      "03-ausencias-partner.md",
+      "03-ausencias-partner.md",
+      "03-ausencias-partner.md",
+      "03-ausencias-partner.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.8254,
+    "n_fts": 20
+  },
+  {
+    "id": "p2",
+    "perfil": "partner",
+    "modo": "vectorial",
+    "pregunta": "¿Qué documentación es obligatoria para crear una requisición?",
+    "gold": "06-reclutamiento-partner.md",
+    "top": [
+      "06-reclutamiento-partner.md",
+      "06-reclutamiento-partner.md",
+      "06-reclutamiento-partner.md",
+      "06-reclutamiento-partner.md",
+      "06-reclutamiento-partner.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7627,
+    "n_fts": 0
+  },
+  {
+    "id": "p2",
+    "perfil": "partner",
+    "modo": "hibrido",
+    "pregunta": "¿Qué documentación es obligatoria para crear una requisición?",
+    "gold": "06-reclutamiento-partner.md",
+    "top": [
+      "06-reclutamiento-partner.md",
+      "06-reclutamiento-partner.md",
+      "06-reclutamiento-partner.md",
+      "06-reclutamiento-partner.md",
+      "06-reclutamiento-partner.md"
+    ],
+    "hit": true,
+    "rank": 1,
+    "del_gold": 5,
+    "mejor_sim": 0.7627,
+    "n_fts": 8
+  }
+]

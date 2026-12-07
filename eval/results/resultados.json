@@ -1,0 +1,1374 @@
+[
+  {
+    "id": "c1",
+    "perfil": "colaborador",
+    "modo": "vectorial",
+    "pregunta": "¿Cómo solicito vacaciones en Workday y qué código de ausencia tengo que elegir?",
+    "answerable": true,
+    "ground_truth": "Entrar a Workday > Menú > Ausencias > Solicitar ausencia, elegir Vacaciones UY (AUS-VAC-UY), indicar fechas y enviar. La solicitud queda pendiente de aprobación del líder.",
+    "respuesta": "Para solicitar vacaciones en Workday, seguí estos pasos:\n\n1. Entrá a **Workday > Menú > Ausencias > Solicitar ausencia** [1].\n2. Elegí el tipo de ausencia **Vacaciones UY (AUS-VAC-UY)** [1].\n3. Indicá la fecha de inicio y de fin [1].\n4. Agregá un comentario si querés y presioná **Enviar** [1].\n\nLa solicitud quedará en estado pendiente hasta que tu líder la apruebe [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.7871,
+    "contextos": [
+      "[1] Ausencias: solicitud y saldo (colaborador) | Sección: Cómo funciona el proceso de vacaciones\nEl proceso tiene tres pasos: la persona colaboradora arma la solicitud, el líder la aprueba y Workday descuenta el saldo. Vos solo ves y usás tu propio saldo; no podés aprobar solicitudes de otras personas.\n\nPara solicitar vacaciones, entrá a **Workday > Menú > Ausencias > Solicitar ausencia**. Elegí el tipo **Vacaciones UY (AUS-VAC-UY)**, indicá la fecha de inicio y de fin, agregá un comentario si querés y presioná **Enviar**. La solicitud queda en estado **Pendiente de aprobación** y le llega una notificación a tu líder.\n\nEl saldo disponible se consulta en **Workday > Menú > Ausencias > Saldo de ausencias**. Si el saldo es menor a los días pedidos, Workday bloquea el envío. En ese caso no fuerces la solicitud: hablá con tu líder o abrí un ticket a Personas & Cultura.",
+      "[2] Ausencias: solicitud y saldo (colaborador) | Sección: General\nEsta guía es para personas colaboradoras. Explica cómo pedir vacaciones y licencias, y qué hacer si Workday muestra un error.",
+      "[3] Ausencias: solicitud y saldo (colaborador) | Sección: Errores frecuentes\n- **“No tenés saldo suficiente”**: el plan asignado no tiene días disponibles o la fecha cae fuera del período de acumulación. Revisá el saldo y consultá a Personas & Cultura.\n- **“El período se superpone con otra ausencia”**: ya existe una solicitud aprobada o pendiente en esas fechas. Cancelá la anterior o cambiá las fechas.\n- **“Tu líder no está disponible”**: Workday no bloquea por eso. La solicitud queda pendiente hasta que el líder o su delegado la revise.",
+      "[4] Ausencias: solicitud y saldo (colaborador) | Sección: Plazos y recomendaciones\nSe recomienda pedir vacaciones con al menos **10 días hábiles** de anticipación, sobre todo si el período incluye un cierre de mes. Para ausencias de menos de un día, usá el tipo **Ausencia parcial** y cargá las horas.\n\nSi tu líder no responde, la solicitud sigue pendiente y no descuenta saldo. Podés cancelarla desde **Ausencias > Mis solicitudes** mientras esté pendiente. Una vez aprobada, la cancelación requiere la aprobación del líder.",
+      "[5] Ausencias: solicitud y saldo (colaborador) | Sección: Licencias y justificativos\n- **Licencia médica:** elegí **Licencia médica UY**, cargá el certificado en PDF y enviá la solicitud dentro de las **48 horas** del inicio.\n- **Licencia por estudio:** adjuntá el comprobante de examen o curso. El líder valida la fecha.\n- **Licencia por duelo:** no requiere documento, pero Personas & Cultura puede pedir respaldo después.\n\nLos documentos se adjuntan en la misma solicitud, en la sección **Adjuntos**. No mandes certificados por correo si ya los cargaste en Workday."
+    ],
+    "fuentes": [
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "Cómo funciona el proceso de vacaciones",
+        "chunk_index": 1,
+        "score": 0.787124,
+        "similitud": 0.7871,
+        "extracto": "El proceso tiene tres pasos: la persona colaboradora arma la solicitud, el líder la aprueba y Workday descuenta el saldo. Vos solo ves y usás tu propio saldo; no podés aprobar solicitudes de otras personas. Para solicitar vacaciones, entrá a **Workday > Menú >..."
+      },
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.763637,
+        "similitud": 0.7636,
+        "extracto": "Esta guía es para personas colaboradoras. Explica cómo pedir vacaciones y licencias, y qué hacer si Workday muestra un error."
+      },
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "Errores frecuentes",
+        "chunk_index": 4,
+        "score": 0.720762,
+        "similitud": 0.7208,
+        "extracto": "- **“No tenés saldo suficiente”**: el plan asignado no tiene días disponibles o la fecha cae fuera del período de acumulación. Revisá el saldo y consultá a Personas & Cultura. - **“El período se superpone con otra ausencia”**: ya existe una solicitud aprobada ..."
+      },
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "Plazos y recomendaciones",
+        "chunk_index": 2,
+        "score": 0.708412,
+        "similitud": 0.7084,
+        "extracto": "Se recomienda pedir vacaciones con al menos **10 días hábiles** de anticipación, sobre todo si el período incluye un cierre de mes. Para ausencias de menos de un día, usá el tipo **Ausencia parcial** y cargá las horas. Si tu líder no responde, la solicitud sig..."
+      },
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "Licencias y justificativos",
+        "chunk_index": 3,
+        "score": 0.696483,
+        "similitud": 0.6965,
+        "extracto": "- **Licencia médica:** elegí **Licencia médica UY**, cargá el certificado en PDF y enviá la solicitud dentro de las **48 horas** del inicio. - **Licencia por estudio:** adjuntá el comprobante de examen o curso. El líder valida la fecha. - **Licencia por duelo:..."
+      }
+    ],
+    "latencia_s": 1.13,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "c1",
+    "perfil": "colaborador",
+    "modo": "hibrido",
+    "pregunta": "¿Cómo solicito vacaciones en Workday y qué código de ausencia tengo que elegir?",
+    "answerable": true,
+    "ground_truth": "Entrar a Workday > Menú > Ausencias > Solicitar ausencia, elegir Vacaciones UY (AUS-VAC-UY), indicar fechas y enviar. La solicitud queda pendiente de aprobación del líder.",
+    "respuesta": "Para solicitar vacaciones en Workday, seguí estos pasos:\n\n1. Entrá a **Workday > Menú > Ausencias > Solicitar ausencia** [1].\n2. Elegí el tipo de ausencia **Vacaciones UY (AUS-VAC-UY)** [1].\n3. Indicá la fecha de inicio y de fin [1].\n4. Agregá un comentario si querés y presioná **Enviar** [1].\n\nRecordá que se recomienda hacer la solicitud con al menos 10 días hábiles de anticipación [3].",
+    "decision": "responder",
+    "mejor_similitud": 0.7871,
+    "contextos": [
+      "[1] Ausencias: solicitud y saldo (colaborador) | Sección: Cómo funciona el proceso de vacaciones\nEl proceso tiene tres pasos: la persona colaboradora arma la solicitud, el líder la aprueba y Workday descuenta el saldo. Vos solo ves y usás tu propio saldo; no podés aprobar solicitudes de otras personas.\n\nPara solicitar vacaciones, entrá a **Workday > Menú > Ausencias > Solicitar ausencia**. Elegí el tipo **Vacaciones UY (AUS-VAC-UY)**, indicá la fecha de inicio y de fin, agregá un comentario si querés y presioná **Enviar**. La solicitud queda en estado **Pendiente de aprobación** y le llega una notificación a tu líder.\n\nEl saldo disponible se consulta en **Workday > Menú > Ausencias > Saldo de ausencias**. Si el saldo es menor a los días pedidos, Workday bloquea el envío. En ese caso no fuerces la solicitud: hablá con tu líder o abrí un ticket a Personas & Cultura.",
+      "[2] Ausencias: solicitud y saldo (colaborador) | Sección: General\nEsta guía es para personas colaboradoras. Explica cómo pedir vacaciones y licencias, y qué hacer si Workday muestra un error.",
+      "[3] Ausencias: solicitud y saldo (colaborador) | Sección: Plazos y recomendaciones\nSe recomienda pedir vacaciones con al menos **10 días hábiles** de anticipación, sobre todo si el período incluye un cierre de mes. Para ausencias de menos de un día, usá el tipo **Ausencia parcial** y cargá las horas.\n\nSi tu líder no responde, la solicitud sigue pendiente y no descuenta saldo. Podés cancelarla desde **Ausencias > Mis solicitudes** mientras esté pendiente. Una vez aprobada, la cancelación requiere la aprobación del líder.",
+      "[4] Ausencias: solicitud y saldo (colaborador) | Sección: Errores frecuentes\n- **“No tenés saldo suficiente”**: el plan asignado no tiene días disponibles o la fecha cae fuera del período de acumulación. Revisá el saldo y consultá a Personas & Cultura.\n- **“El período se superpone con otra ausencia”**: ya existe una solicitud aprobada o pendiente en esas fechas. Cancelá la anterior o cambiá las fechas.\n- **“Tu líder no está disponible”**: Workday no bloquea por eso. La solicitud queda pendiente hasta que el líder o su delegado la revise.",
+      "[5] Ausencias: solicitud y saldo (colaborador) | Sección: Qué no puedo hacer desde mi perfil\nNo puedo aprobar mis propias vacaciones, no puedo cambiar el saldo y no puedo modificar el plan de ausencias. Esas acciones son del líder o de Personas & Cultura."
+    ],
+    "fuentes": [
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "Cómo funciona el proceso de vacaciones",
+        "chunk_index": 1,
+        "score": 0.032787,
+        "similitud": 0.7871,
+        "extracto": "El proceso tiene tres pasos: la persona colaboradora arma la solicitud, el líder la aprueba y Workday descuenta el saldo. Vos solo ves y usás tu propio saldo; no podés aprobar solicitudes de otras personas. Para solicitar vacaciones, entrá a **Workday > Menú >..."
+      },
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.032002,
+        "similitud": 0.7636,
+        "extracto": "Esta guía es para personas colaboradoras. Explica cómo pedir vacaciones y licencias, y qué hacer si Workday muestra un error."
+      },
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "Plazos y recomendaciones",
+        "chunk_index": 2,
+        "score": 0.031754,
+        "similitud": 0.7084,
+        "extracto": "Se recomienda pedir vacaciones con al menos **10 días hábiles** de anticipación, sobre todo si el período incluye un cierre de mes. Para ausencias de menos de un día, usá el tipo **Ausencia parcial** y cargá las horas. Si tu líder no responde, la solicitud sig..."
+      },
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "Errores frecuentes",
+        "chunk_index": 4,
+        "score": 0.030798,
+        "similitud": 0.7208,
+        "extracto": "- **“No tenés saldo suficiente”**: el plan asignado no tiene días disponibles o la fecha cae fuera del período de acumulación. Revisá el saldo y consultá a Personas & Cultura. - **“El período se superpone con otra ausencia”**: ya existe una solicitud aprobada ..."
+      },
+      {
+        "archivo": "01-ausencias-colaborador.md",
+        "titulo": "Ausencias: solicitud y saldo (colaborador)",
+        "modulo": "ausencias",
+        "perfil": "colaborador",
+        "seccion": "Qué no puedo hacer desde mi perfil",
+        "chunk_index": 5,
+        "score": 0.030777,
+        "similitud": 0.6803,
+        "extracto": "No puedo aprobar mis propias vacaciones, no puedo cambiar el saldo y no puedo modificar el plan de ausencias. Esas acciones son del líder o de Personas & Cultura."
+      }
+    ],
+    "latencia_s": 1.76,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "c2",
+    "perfil": "colaborador",
+    "modo": "vectorial",
+    "pregunta": "¿Dónde encuentro mi recibo de sueldo y cuántos meses puedo consultar?",
+    "answerable": true,
+    "ground_truth": "En Workday > Compensaciones > Recibo de sueldo. Se pueden consultar los últimos 24 meses en PDF.",
+    "respuesta": "Podés encontrar tu recibo de sueldo ingresando en **Workday > Compensaciones > Recibo de sueldo**, donde elegís el período y descargás el PDF [1]. \n\nWorkday guarda los últimos **24 meses** de recibos [1]. Si necesitás uno más antiguo, tenés que abrir un ticket a Personas & Cultura [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.7746,
+    "contextos": [
+      "[1] Compensaciones: recibo y banda (colaborador) | Sección: Dónde veo mi recibo de sueldo\nEntrá a **Workday > Compensaciones > Recibo de sueldo**. Elegí el período y descargá el PDF. Workday guarda los últimos **24 meses**. Si necesitás un recibo más viejo, abrí un ticket a Personas & Cultura.\n\nEl recibo muestra el salario base, los conceptos variables, los descuentos y el neto. Si el período no aparece, puede estar en proceso de cierre de nómina. Esperá 48 horas y volvé a consultar.",
+      "[2] Compensaciones: recibo y banda (colaborador) | Sección: Cómo entiendo mi banda salarial\nEn **Workday > Compensaciones > Mi compensación** ves tu puesto, tu banda y la posición relativa dentro de la banda. La banda tiene un mínimo, un punto medio y un máximo. Workday no muestra el salario de otras personas.\n\nLa banda no es una promesa de aumento. Los aumentos se definen en el ciclo de mérito y los aprueba Personas & Cultura. Si tenés dudas sobre tu posición, hablá con tu líder.",
+      "[3] Compensaciones: recibo y banda (colaborador) | Sección: General\nEsta guía es para personas colaboradoras. Explica dónde ver el recibo, cómo leer la banda salarial y qué hacer si falta un pago.",
+      "[4] Compensaciones: recibo y banda (colaborador) | Sección: Qué no puedo hacer desde mi perfil\nNo puedo cambiar mi salario, mi banda ni mis datos bancarios. Los datos bancarios se actualizan en **Perfil > Datos de pago** con validación de P&C. No puedo ver la compensación de otras personas.",
+      "[5] Compensaciones: recibo y banda (colaborador) | Sección: Bonos y ajustes\nEl bono anual se paga en la fecha que comunica P&C. Si ingresaste durante el año, el monto puede ser proporcional. El detalle aparece en **Compensaciones > Mi compensación > Bono**.\n\nSi no ves un aumento aprobado, revisá primero la fecha de vigencia. Los cambios de salario impactan en el recibo del mes siguiente. Si después de ese plazo no aparece, abrí un ticket con el número de aprobación."
+    ],
+    "fuentes": [
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "Dónde veo mi recibo de sueldo",
+        "chunk_index": 1,
+        "score": 0.774593,
+        "similitud": 0.7746,
+        "extracto": "Entrá a **Workday > Compensaciones > Recibo de sueldo**. Elegí el período y descargá el PDF. Workday guarda los últimos **24 meses**. Si necesitás un recibo más viejo, abrí un ticket a Personas & Cultura. El recibo muestra el salario base, los conceptos variab..."
+      },
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "Cómo entiendo mi banda salarial",
+        "chunk_index": 2,
+        "score": 0.669362,
+        "similitud": 0.6694,
+        "extracto": "En **Workday > Compensaciones > Mi compensación** ves tu puesto, tu banda y la posición relativa dentro de la banda. La banda tiene un mínimo, un punto medio y un máximo. Workday no muestra el salario de otras personas. La banda no es una promesa de aumento. L..."
+      },
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.667827,
+        "similitud": 0.6678,
+        "extracto": "Esta guía es para personas colaboradoras. Explica dónde ver el recibo, cómo leer la banda salarial y qué hacer si falta un pago."
+      },
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "Qué no puedo hacer desde mi perfil",
+        "chunk_index": 4,
+        "score": 0.664928,
+        "similitud": 0.6649,
+        "extracto": "No puedo cambiar mi salario, mi banda ni mis datos bancarios. Los datos bancarios se actualizan en **Perfil > Datos de pago** con validación de P&C. No puedo ver la compensación de otras personas."
+      },
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "Bonos y ajustes",
+        "chunk_index": 3,
+        "score": 0.654929,
+        "similitud": 0.6549,
+        "extracto": "El bono anual se paga en la fecha que comunica P&C. Si ingresaste durante el año, el monto puede ser proporcional. El detalle aparece en **Compensaciones > Mi compensación > Bono**. Si no ves un aumento aprobado, revisá primero la fecha de vigencia. Los cambio..."
+      }
+    ],
+    "latencia_s": 1.76,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "c2",
+    "perfil": "colaborador",
+    "modo": "hibrido",
+    "pregunta": "¿Dónde encuentro mi recibo de sueldo y cuántos meses puedo consultar?",
+    "answerable": true,
+    "ground_truth": "En Workday > Compensaciones > Recibo de sueldo. Se pueden consultar los últimos 24 meses en PDF.",
+    "respuesta": "Para ver tu recibo de sueldo en Workday, seguí estos pasos:\n\n1. Entrá a **Workday > Compensaciones > Recibo de sueldo** [1].\n2. Elegí el período que necesitás y descargá el PDF [1].\n\nWorkday te permite consultar los últimos **24 meses** [1]. Si necesitás un recibo más antiguo, tenés que abrir un ticket a Personas & Cultura [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.7746,
+    "contextos": [
+      "[1] Compensaciones: recibo y banda (colaborador) | Sección: Dónde veo mi recibo de sueldo\nEntrá a **Workday > Compensaciones > Recibo de sueldo**. Elegí el período y descargá el PDF. Workday guarda los últimos **24 meses**. Si necesitás un recibo más viejo, abrí un ticket a Personas & Cultura.\n\nEl recibo muestra el salario base, los conceptos variables, los descuentos y el neto. Si el período no aparece, puede estar en proceso de cierre de nómina. Esperá 48 horas y volvé a consultar.",
+      "[2] Compensaciones: recibo y banda (colaborador) | Sección: Cómo entiendo mi banda salarial\nEn **Workday > Compensaciones > Mi compensación** ves tu puesto, tu banda y la posición relativa dentro de la banda. La banda tiene un mínimo, un punto medio y un máximo. Workday no muestra el salario de otras personas.\n\nLa banda no es una promesa de aumento. Los aumentos se definen en el ciclo de mérito y los aprueba Personas & Cultura. Si tenés dudas sobre tu posición, hablá con tu líder.",
+      "[3] Compensaciones: recibo y banda (colaborador) | Sección: General\nEsta guía es para personas colaboradoras. Explica dónde ver el recibo, cómo leer la banda salarial y qué hacer si falta un pago.",
+      "[4] Compensaciones: recibo y banda (colaborador) | Sección: Bonos y ajustes\nEl bono anual se paga en la fecha que comunica P&C. Si ingresaste durante el año, el monto puede ser proporcional. El detalle aparece en **Compensaciones > Mi compensación > Bono**.\n\nSi no ves un aumento aprobado, revisá primero la fecha de vigencia. Los cambios de salario impactan en el recibo del mes siguiente. Si después de ese plazo no aparece, abrí un ticket con el número de aprobación.",
+      "[5] Compensaciones: recibo y banda (colaborador) | Sección: Qué no puedo hacer desde mi perfil\nNo puedo cambiar mi salario, mi banda ni mis datos bancarios. Los datos bancarios se actualizan en **Perfil > Datos de pago** con validación de P&C. No puedo ver la compensación de otras personas."
+    ],
+    "fuentes": [
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "Dónde veo mi recibo de sueldo",
+        "chunk_index": 1,
+        "score": 0.032787,
+        "similitud": 0.7746,
+        "extracto": "Entrá a **Workday > Compensaciones > Recibo de sueldo**. Elegí el período y descargá el PDF. Workday guarda los últimos **24 meses**. Si necesitás un recibo más viejo, abrí un ticket a Personas & Cultura. El recibo muestra el salario base, los conceptos variab..."
+      },
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "Cómo entiendo mi banda salarial",
+        "chunk_index": 2,
+        "score": 0.031754,
+        "similitud": 0.6694,
+        "extracto": "En **Workday > Compensaciones > Mi compensación** ves tu puesto, tu banda y la posición relativa dentro de la banda. La banda tiene un mínimo, un punto medio y un máximo. Workday no muestra el salario de otras personas. La banda no es una promesa de aumento. L..."
+      },
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.031746,
+        "similitud": 0.6678,
+        "extracto": "Esta guía es para personas colaboradoras. Explica dónde ver el recibo, cómo leer la banda salarial y qué hacer si falta un pago."
+      },
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "Bonos y ajustes",
+        "chunk_index": 3,
+        "score": 0.031514,
+        "similitud": 0.6549,
+        "extracto": "El bono anual se paga en la fecha que comunica P&C. Si ingresaste durante el año, el monto puede ser proporcional. El detalle aparece en **Compensaciones > Mi compensación > Bono**. Si no ves un aumento aprobado, revisá primero la fecha de vigencia. Los cambio..."
+      },
+      {
+        "archivo": "04-compensaciones-colaborador.md",
+        "titulo": "Compensaciones: recibo y banda (colaborador)",
+        "modulo": "compensaciones",
+        "perfil": "colaborador",
+        "seccion": "Qué no puedo hacer desde mi perfil",
+        "chunk_index": 4,
+        "score": 0.03101,
+        "similitud": 0.6649,
+        "extracto": "No puedo cambiar mi salario, mi banda ni mis datos bancarios. Los datos bancarios se actualizan en **Perfil > Datos de pago** con validación de P&C. No puedo ver la compensación de otras personas."
+      }
+    ],
+    "latencia_s": 2.09,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "c3",
+    "perfil": "colaborador",
+    "modo": "vectorial",
+    "pregunta": "¿Qué hago si no estoy de acuerdo con mi evaluación de desempeño?",
+    "answerable": true,
+    "ground_truth": "Hablar primero con el líder. Si no se resuelve, abrir un ticket a Personas & Cultura. La calificación no se cambia por pedido directo; se revisa con evidencia.",
+    "respuesta": "Si no estás de acuerdo con tu evaluación de desempeño, seguí estos pasos:\n\n1. Hablá primero con tu líder [1].\n2. Si el tema no se resuelve, abro un ticket a Personas & Cultura [1]. Recordá que la calificación no se cambia por pedido directo, sino que se revisa el caso y se ajusta con evidencia si corresponde [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.7502,
+    "contextos": [
+      "[1] Talento: perfil, objetivos y evaluación | Sección: Cómo funciona la evaluación de desempeño\nEl ciclo tiene autoevaluación, revisión del líder, calibración y feedback. La autoevaluación se completa en **Talento > Evaluación**. Después el líder califica y P&C calibra entre equipos. La calibración no se muestra en Workday.\n\nSi no estoy de acuerdo con mi evaluación, hablo primero con mi líder. Si no se resuelve, abro un ticket a Personas & Cultura. La calificación no se cambia por pedido directo: se revisa el caso y, si corresponde, se ajusta con evidencia.",
+      "[2] Talento: perfil, objetivos y evaluación | Sección: Qué no puedo hacer desde mi perfil\nNo puedo cambiar mi líder, mi puesto ni mi banda. Tampoco puedo ver las notas de calibración ni las evaluaciones de otras personas.",
+      "[3] Talento: perfil, objetivos y evaluación | Sección: General\nEsta guía aplica a todos los perfiles. Explica cómo mantener el perfil, cargar objetivos y participar del ciclo de desempeño.",
+      "[4] Talento: perfil, objetivos y evaluación | Sección: Feedback y check-ins\nEl feedback continuo se registra en **Talento > Feedback**. Puede ser visible para la persona o privado para el líder, según cómo se cargue. Los check-ins no reemplazan la evaluación formal.",
+      "[5] Talento: perfil, objetivos y evaluación | Sección: Cómo actualizo mi perfil\nEntrá a **Workday > Perfil > Datos personales**. Podés actualizar teléfono, dirección y contacto de emergencia. Los cambios de nombre legal, documento o fecha de ingreso los valida Personas & Cultura.\n\nMantené actualizado el **puesto** y el **líder directo**. Si el líder cambió y Workday no lo refleja, abrí un ticket. No cambies el puesto por tu cuenta."
+    ],
+    "fuentes": [
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "Cómo funciona la evaluación de desempeño",
+        "chunk_index": 3,
+        "score": 0.750204,
+        "similitud": 0.7502,
+        "extracto": "El ciclo tiene autoevaluación, revisión del líder, calibración y feedback. La autoevaluación se completa en **Talento > Evaluación**. Después el líder califica y P&C calibra entre equipos. La calibración no se muestra en Workday. Si no estoy de acuerdo con mi ..."
+      },
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "Qué no puedo hacer desde mi perfil",
+        "chunk_index": 5,
+        "score": 0.656883,
+        "similitud": 0.6569,
+        "extracto": "No puedo cambiar mi líder, mi puesto ni mi banda. Tampoco puedo ver las notas de calibración ni las evaluaciones de otras personas."
+      },
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.64426,
+        "similitud": 0.6443,
+        "extracto": "Esta guía aplica a todos los perfiles. Explica cómo mantener el perfil, cargar objetivos y participar del ciclo de desempeño."
+      },
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "Feedback y check-ins",
+        "chunk_index": 4,
+        "score": 0.62308,
+        "similitud": 0.6231,
+        "extracto": "El feedback continuo se registra en **Talento > Feedback**. Puede ser visible para la persona o privado para el líder, según cómo se cargue. Los check-ins no reemplazan la evaluación formal."
+      },
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "Cómo actualizo mi perfil",
+        "chunk_index": 1,
+        "score": 0.618724,
+        "similitud": 0.6187,
+        "extracto": "Entrá a **Workday > Perfil > Datos personales**. Podés actualizar teléfono, dirección y contacto de emergencia. Los cambios de nombre legal, documento o fecha de ingreso los valida Personas & Cultura. Mantené actualizado el **puesto** y el **líder directo**. S..."
+      }
+    ],
+    "latencia_s": 1.87,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "c3",
+    "perfil": "colaborador",
+    "modo": "hibrido",
+    "pregunta": "¿Qué hago si no estoy de acuerdo con mi evaluación de desempeño?",
+    "answerable": true,
+    "ground_truth": "Hablar primero con el líder. Si no se resuelve, abrir un ticket a Personas & Cultura. La calificación no se cambia por pedido directo; se revisa con evidencia.",
+    "respuesta": "Si no estás de acuerdo con tu evaluación de desempeño, hacé lo siguiente:\n\n1. Hablá primero con tu líder [1].\n2. Si el tema no se resuelve, abro un ticket a Personas & Cultura [1]. Recordá que la calificación no se cambia por pedido directo, sino que se revisa el caso y, si corresponde, se ajusta con evidencia [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.7502,
+    "contextos": [
+      "[1] Talento: perfil, objetivos y evaluación | Sección: Cómo funciona la evaluación de desempeño\nEl ciclo tiene autoevaluación, revisión del líder, calibración y feedback. La autoevaluación se completa en **Talento > Evaluación**. Después el líder califica y P&C calibra entre equipos. La calibración no se muestra en Workday.\n\nSi no estoy de acuerdo con mi evaluación, hablo primero con mi líder. Si no se resuelve, abro un ticket a Personas & Cultura. La calificación no se cambia por pedido directo: se revisa el caso y, si corresponde, se ajusta con evidencia.",
+      "[2] Talento: perfil, objetivos y evaluación | Sección: General\nEsta guía aplica a todos los perfiles. Explica cómo mantener el perfil, cargar objetivos y participar del ciclo de desempeño.",
+      "[3] Talento: perfil, objetivos y evaluación | Sección: Qué no puedo hacer desde mi perfil\nNo puedo cambiar mi líder, mi puesto ni mi banda. Tampoco puedo ver las notas de calibración ni las evaluaciones de otras personas.",
+      "[4] Talento: perfil, objetivos y evaluación | Sección: Feedback y check-ins\nEl feedback continuo se registra en **Talento > Feedback**. Puede ser visible para la persona o privado para el líder, según cómo se cargue. Los check-ins no reemplazan la evaluación formal.",
+      "[5] Talento: perfil, objetivos y evaluación | Sección: Cómo actualizo mi perfil\nEntrá a **Workday > Perfil > Datos personales**. Podés actualizar teléfono, dirección y contacto de emergencia. Los cambios de nombre legal, documento o fecha de ingreso los valida Personas & Cultura.\n\nMantené actualizado el **puesto** y el **líder directo**. Si el líder cambió y Workday no lo refleja, abrí un ticket. No cambies el puesto por tu cuenta."
+    ],
+    "fuentes": [
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "Cómo funciona la evaluación de desempeño",
+        "chunk_index": 3,
+        "score": 0.032787,
+        "similitud": 0.7502,
+        "extracto": "El ciclo tiene autoevaluación, revisión del líder, calibración y feedback. La autoevaluación se completa en **Talento > Evaluación**. Después el líder califica y P&C calibra entre equipos. La calibración no se muestra en Workday. Si no estoy de acuerdo con mi ..."
+      },
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.032002,
+        "similitud": 0.6443,
+        "extracto": "Esta guía aplica a todos los perfiles. Explica cómo mantener el perfil, cargar objetivos y participar del ciclo de desempeño."
+      },
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "Qué no puedo hacer desde mi perfil",
+        "chunk_index": 5,
+        "score": 0.031754,
+        "similitud": 0.6569,
+        "extracto": "No puedo cambiar mi líder, mi puesto ni mi banda. Tampoco puedo ver las notas de calibración ni las evaluaciones de otras personas."
+      },
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "Feedback y check-ins",
+        "chunk_index": 4,
+        "score": 0.031498,
+        "similitud": 0.6231,
+        "extracto": "El feedback continuo se registra en **Talento > Feedback**. Puede ser visible para la persona o privado para el líder, según cómo se cargue. Los check-ins no reemplazan la evaluación formal."
+      },
+      {
+        "archivo": "07-talento-todos.md",
+        "titulo": "Talento: perfil, objetivos y evaluación",
+        "modulo": "talento",
+        "perfil": "todos",
+        "seccion": "Cómo actualizo mi perfil",
+        "chunk_index": 1,
+        "score": 0.030769,
+        "similitud": 0.6187,
+        "extracto": "Entrá a **Workday > Perfil > Datos personales**. Podés actualizar teléfono, dirección y contacto de emergencia. Los cambios de nombre legal, documento o fecha de ingreso los valida Personas & Cultura. Mantené actualizado el **puesto** y el **líder directo**. S..."
+      }
+    ],
+    "latencia_s": 1.99,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "l1",
+    "perfil": "lider",
+    "modo": "vectorial",
+    "pregunta": "¿Cómo apruebo una solicitud de vacaciones de alguien de mi equipo?",
+    "answerable": true,
+    "ground_truth": "Workday > Equipo > Ausencias > Bandeja de aprobaciones. Revisar saldo y calendario, y aprobar o rechazar con comentario.",
+    "respuesta": "Para aprobar una solicitud de vacaciones de alguien de tu equipo, seguí estos pasos:\n\n1. Entrá a **Workday > Equipo > Ausencias > Bandeja de aprobaciones** (o abrí directamente la Bandeja de aprobaciones) [1, 2].\n2. Filtrá por **Vacaciones UY (AUS-VAC-UY)** [1].\n3. Revisá el saldo, las fechas, el calendario del equipo y asegurate de que haya cobertura suficiente y sin superposiciones [1, 2].\n4. Elegí **Aprobar** o **Rechazar** y dejá un comentario claro que la persona colaboradora pueda ver [1, 2]. Si falta información, usá **Devolver** [1].\n\nTené en cuenta que el plazo para responder es de 3 días hábiles; si no lo hacés, Workday escalará automáticamente la solicitud a la persona partner de Personas & Cultura [2].",
+    "decision": "responder",
+    "mejor_similitud": 0.7954,
+    "contextos": [
+      "[1] Ausencias: aprobación y equipo (líder) | Sección: Cómo apruebo una solicitud de vacaciones\n1. Abrí **Bandeja de aprobaciones**.\n2. Filtrá por **Vacaciones UY (AUS-VAC-UY)**.\n3. Revisá el saldo y el calendario del equipo.\n4. Aprobá o rechazá con un comentario claro.\n5. Si falta información, usá **Devolver** en lugar de rechazar.\n\nNo puedo aprobar mi propia ausencia. Si necesito vacaciones, la solicitud la aprueba mi líder o la persona partner de P&C.",
+      "[2] Ausencias: aprobación y equipo (líder) | Sección: Cómo funciona el proceso de vacaciones para mi equipo\nLa persona colaboradora crea la solicitud en Workday, el líder la revisa y la aprueba o rechaza, y recién ahí se descuenta el saldo. El líder no carga la solicitud por la persona colaboradora salvo una excepción autorizada por Personas & Cultura.\n\nPara aprobar, entrá a **Workday > Equipo > Ausencias > Bandeja de aprobaciones**. Vas a ver las solicitudes pendientes con el saldo, las fechas y el calendario del equipo. Revisá que no haya superposición con otras ausencias y que el equipo tenga cobertura suficiente. Después elegí **Aprobar** o **Rechazar** y dejá un comentario. El comentario lo ve la persona colaboradora.\n\nEl acuerdo de servicio interno es responder en **3 días hábiles**. Si la solicitud no se aprueba en ese plazo, Workday la escala automáticamente a la persona partner de Personas & Cultura. El líder sigue viendo la solicitud en la bandeja y puede aprobarla igual.",
+      "[3] Ausencias: aprobación y equipo (líder) | Sección: General\nEsta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba.",
+      "[4] Ausencias: aprobación y equipo (líder) | Sección: Delegación y ausencias del líder\nSi voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar saldos ni planes.\n\nLa delegación no reemplaza la aprobación de P&C para excepciones. Si el caso requiere una regla especial, se deriva a la persona partner.",
+      "[5] Ausencias: aprobación y equipo (líder) | Sección: Reglas que tengo que mirar\n- **Cobertura mínima:** el equipo no debería quedar sin cobertura en un mismo turno.\n- **Fechas bloqueadas:** algunas áreas tienen períodos de cierre. Workday muestra una advertencia, no siempre bloquea.\n- **Arrastre de días:** si la persona colaboradora pide días de un período anterior, puede requerir aprobación de P&C.\n- **Excepciones:** no las resuelvo por Workday. Abro un ticket a Personas & Cultura con el caso."
+    ],
+    "fuentes": [
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Cómo apruebo una solicitud de vacaciones",
+        "chunk_index": 2,
+        "score": 0.795351,
+        "similitud": 0.7954,
+        "extracto": "1. Abrí **Bandeja de aprobaciones**. 2. Filtrá por **Vacaciones UY (AUS-VAC-UY)**. 3. Revisá el saldo y el calendario del equipo. 4. Aprobá o rechazá con un comentario claro. 5. Si falta información, usá **Devolver** en lugar de rechazar. No puedo aprobar mi p..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Cómo funciona el proceso de vacaciones para mi equipo",
+        "chunk_index": 1,
+        "score": 0.77301,
+        "similitud": 0.773,
+        "extracto": "La persona colaboradora crea la solicitud en Workday, el líder la revisa y la aprueba o rechaza, y recién ahí se descuenta el saldo. El líder no carga la solicitud por la persona colaboradora salvo una excepción autorizada por Personas & Cultura. Para aprobar,..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.730568,
+        "similitud": 0.7306,
+        "extracto": "Esta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Delegación y ausencias del líder",
+        "chunk_index": 3,
+        "score": 0.712891,
+        "similitud": 0.7129,
+        "extracto": "Si voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar ..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Reglas que tengo que mirar",
+        "chunk_index": 4,
+        "score": 0.70031,
+        "similitud": 0.7003,
+        "extracto": "- **Cobertura mínima:** el equipo no debería quedar sin cobertura en un mismo turno. - **Fechas bloqueadas:** algunas áreas tienen períodos de cierre. Workday muestra una advertencia, no siempre bloquea. - **Arrastre de días:** si la persona colaboradora pide ..."
+      }
+    ],
+    "latencia_s": 2.34,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "l1",
+    "perfil": "lider",
+    "modo": "hibrido",
+    "pregunta": "¿Cómo apruebo una solicitud de vacaciones de alguien de mi equipo?",
+    "answerable": true,
+    "ground_truth": "Workday > Equipo > Ausencias > Bandeja de aprobaciones. Revisar saldo y calendario, y aprobar o rechazar con comentario.",
+    "respuesta": "Para aprobar una solicitud de vacaciones de alguien de tu equipo, seguí estos pasos:\n\n1. Entrá a **Workday > Equipo > Ausencias > Bandeja de aprobaciones** (o abrila directamente desde tu bandeja y filtrá por **Vacaciones UY (AUS-VAC-UY)**) [1], [2].\n2. Revisá el saldo, las fechas, el calendario del equipo y verificá que haya cobertura suficiente [1], [2].\n3. Elegí **Aprobar** o **Rechazar** y agregá un comentario claro que va a ver la persona colaboradora [1], [2]. Si falta información, usá **Devolver** en lugar de rechazar [1].\n\nTené en cuenta que el plazo para responder es de 3 días hábiles; si no lo hacés, Workday escalará la solicitud automáticamente a la persona partner de P&C, aunque vas a poder seguir aprobándola desde tu bandeja [2].",
+    "decision": "responder",
+    "mejor_similitud": 0.7954,
+    "contextos": [
+      "[1] Ausencias: aprobación y equipo (líder) | Sección: Cómo apruebo una solicitud de vacaciones\n1. Abrí **Bandeja de aprobaciones**.\n2. Filtrá por **Vacaciones UY (AUS-VAC-UY)**.\n3. Revisá el saldo y el calendario del equipo.\n4. Aprobá o rechazá con un comentario claro.\n5. Si falta información, usá **Devolver** en lugar de rechazar.\n\nNo puedo aprobar mi propia ausencia. Si necesito vacaciones, la solicitud la aprueba mi líder o la persona partner de P&C.",
+      "[2] Ausencias: aprobación y equipo (líder) | Sección: Cómo funciona el proceso de vacaciones para mi equipo\nLa persona colaboradora crea la solicitud en Workday, el líder la revisa y la aprueba o rechaza, y recién ahí se descuenta el saldo. El líder no carga la solicitud por la persona colaboradora salvo una excepción autorizada por Personas & Cultura.\n\nPara aprobar, entrá a **Workday > Equipo > Ausencias > Bandeja de aprobaciones**. Vas a ver las solicitudes pendientes con el saldo, las fechas y el calendario del equipo. Revisá que no haya superposición con otras ausencias y que el equipo tenga cobertura suficiente. Después elegí **Aprobar** o **Rechazar** y dejá un comentario. El comentario lo ve la persona colaboradora.\n\nEl acuerdo de servicio interno es responder en **3 días hábiles**. Si la solicitud no se aprueba en ese plazo, Workday la escala automáticamente a la persona partner de Personas & Cultura. El líder sigue viendo la solicitud en la bandeja y puede aprobarla igual.",
+      "[3] Ausencias: aprobación y equipo (líder) | Sección: General\nEsta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba.",
+      "[4] Compensaciones: ciclo de mérito (líder) | Sección: Cómo asigno un aumento en el ciclo de mérito\n1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo**.\n2. Revisá el presupuesto asignado y la elegibilidad de cada persona.\n3. Cargá el porcentaje o monto propuesto.\n4. Agregá una justificación breve: desempeño, banda y riesgo de retención.\n5. Enviá a **Calibración**. P&C revisa y aprueba.\n\nEl sistema no te deja superar el presupuesto del equipo. Si el caso es urgente y queda fuera del presupuesto, se pide una excepción a P&C con un ticket. La excepción no está garantizada.",
+      "[5] Ausencias: aprobación y equipo (líder) | Sección: Delegación y ausencias del líder\nSi voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar saldos ni planes.\n\nLa delegación no reemplaza la aprobación de P&C para excepciones. Si el caso requiere una regla especial, se deriva a la persona partner."
+    ],
+    "fuentes": [
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Cómo apruebo una solicitud de vacaciones",
+        "chunk_index": 2,
+        "score": 0.032522,
+        "similitud": 0.7954,
+        "extracto": "1. Abrí **Bandeja de aprobaciones**. 2. Filtrá por **Vacaciones UY (AUS-VAC-UY)**. 3. Revisá el saldo y el calendario del equipo. 4. Aprobá o rechazá con un comentario claro. 5. Si falta información, usá **Devolver** en lugar de rechazar. No puedo aprobar mi p..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Cómo funciona el proceso de vacaciones para mi equipo",
+        "chunk_index": 1,
+        "score": 0.032522,
+        "similitud": 0.773,
+        "extracto": "La persona colaboradora crea la solicitud en Workday, el líder la revisa y la aprueba o rechaza, y recién ahí se descuenta el saldo. El líder no carga la solicitud por la persona colaboradora salvo una excepción autorizada por Personas & Cultura. Para aprobar,..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.031498,
+        "similitud": 0.7306,
+        "extracto": "Esta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba."
+      },
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "Cómo asigno un aumento en el ciclo de mérito",
+        "chunk_index": 2,
+        "score": 0.030798,
+        "similitud": 0.64,
+        "extracto": "1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo**. 2. Revisá el presupuesto asignado y la elegibilidad de cada persona. 3. Cargá el porcentaje o monto propuesto. 4. Agregá una justificación breve: desempeño, banda y riesgo de retención. 5. ..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Delegación y ausencias del líder",
+        "chunk_index": 3,
+        "score": 0.030331,
+        "similitud": 0.7129,
+        "extracto": "Si voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar ..."
+      }
+    ],
+    "latencia_s": 1.38,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "l2",
+    "perfil": "lider",
+    "modo": "vectorial",
+    "pregunta": "¿Cómo asigno un aumento en el ciclo de mérito?",
+    "answerable": true,
+    "ground_truth": "Workday > Compensaciones > Ciclo de mérito > Mi equipo. Cargar el aumento dentro del presupuesto, justificarlo y enviarlo a calibración y aprobación de P&C.",
+    "respuesta": "Para asignar un aumento en el ciclo de mérito, seguí estos pasos:\n\n1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo** [1].\n2. Revisá el presupuesto asignado y la elegibilidad de cada persona [1].\n3. Cargá el porcentaje o monto propuesto [1].\n4. Agregá una justificación breve considerando desempeño, banda y riesgo de retención [1].\n5. Enviá a **Calibración** para que P&C lo revise y apruebe [1].\n\nRecordá que no podés superar el presupuesto del equipo; si necesitás un caso urgente fuera de presupuesto, debés solicitar una excepción a P&C mediante un ticket [1]. No prometas aumentos antes de la aprobación [2].",
+    "decision": "responder",
+    "mejor_similitud": 0.821,
+    "contextos": [
+      "[1] Compensaciones: ciclo de mérito (líder) | Sección: Cómo asigno un aumento en el ciclo de mérito\n1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo**.\n2. Revisá el presupuesto asignado y la elegibilidad de cada persona.\n3. Cargá el porcentaje o monto propuesto.\n4. Agregá una justificación breve: desempeño, banda y riesgo de retención.\n5. Enviá a **Calibración**. P&C revisa y aprueba.\n\nEl sistema no te deja superar el presupuesto del equipo. Si el caso es urgente y queda fuera del presupuesto, se pide una excepción a P&C con un ticket. La excepción no está garantizada.",
+      "[2] Compensaciones: ciclo de mérito (líder) | Sección: Cómo funciona el ciclo de mérito\nEl ciclo tiene cuatro etapas: Personas & Cultura comunica el presupuesto, el líder propone los aumentos de su equipo, se hace la calibración entre líderes y P&C aprueba. Después Nómina ejecuta el cambio en la fecha de vigencia.\n\nEl líder no promete aumentos antes de la aprobación. Tampoco puede cambiar el salario por fuera del ciclo, salvo una excepción aprobada por P&C.",
+      "[3] Compensaciones: ciclo de mérito (líder) | Sección: General\nEsta guía es para líderes. Explica cómo proponer aumentos dentro del ciclo de mérito y cómo preparar la conversación con el equipo.",
+      "[4] Compensaciones: ciclo de mérito (líder) | Sección: Calibración y conversación\nLa calibración compara propuestas entre equipos para evitar sesgos. El líder participa con su persona partner. Después de la aprobación, Workday genera la carta de aumento y la fecha de vigencia.\n\nPara preparar la conversación, usá **Compensaciones > Resumen de compensación**. Mirá la banda, la posición actual y el cambio propuesto. Explicá el criterio y evitá comparar con otras personas.",
+      "[5] Compensaciones: ciclo de mérito (líder) | Sección: Qué no puedo hacer desde mi perfil\nNo puedo cambiar el salario fuera del ciclo, no puedo ver el presupuesto de otros equipos y no puedo aprobar mi propio aumento. Tampoco puedo modificar la banda del puesto: eso es de P&C."
+    ],
+    "fuentes": [
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "Cómo asigno un aumento en el ciclo de mérito",
+        "chunk_index": 2,
+        "score": 0.820955,
+        "similitud": 0.821,
+        "extracto": "1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo**. 2. Revisá el presupuesto asignado y la elegibilidad de cada persona. 3. Cargá el porcentaje o monto propuesto. 4. Agregá una justificación breve: desempeño, banda y riesgo de retención. 5. ..."
+      },
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "Cómo funciona el ciclo de mérito",
+        "chunk_index": 1,
+        "score": 0.791802,
+        "similitud": 0.7918,
+        "extracto": "El ciclo tiene cuatro etapas: Personas & Cultura comunica el presupuesto, el líder propone los aumentos de su equipo, se hace la calibración entre líderes y P&C aprueba. Después Nómina ejecuta el cambio en la fecha de vigencia. El líder no promete aumentos ant..."
+      },
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.761557,
+        "similitud": 0.7616,
+        "extracto": "Esta guía es para líderes. Explica cómo proponer aumentos dentro del ciclo de mérito y cómo preparar la conversación con el equipo."
+      },
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "Calibración y conversación",
+        "chunk_index": 3,
+        "score": 0.745609,
+        "similitud": 0.7456,
+        "extracto": "La calibración compara propuestas entre equipos para evitar sesgos. El líder participa con su persona partner. Después de la aprobación, Workday genera la carta de aumento y la fecha de vigencia. Para preparar la conversación, usá **Compensaciones > Resumen de..."
+      },
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "Qué no puedo hacer desde mi perfil",
+        "chunk_index": 4,
+        "score": 0.727708,
+        "similitud": 0.7277,
+        "extracto": "No puedo cambiar el salario fuera del ciclo, no puedo ver el presupuesto de otros equipos y no puedo aprobar mi propio aumento. Tampoco puedo modificar la banda del puesto: eso es de P&C."
+      }
+    ],
+    "latencia_s": 1.12,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "l2",
+    "perfil": "lider",
+    "modo": "hibrido",
+    "pregunta": "¿Cómo asigno un aumento en el ciclo de mérito?",
+    "answerable": true,
+    "ground_truth": "Workday > Compensaciones > Ciclo de mérito > Mi equipo. Cargar el aumento dentro del presupuesto, justificarlo y enviarlo a calibración y aprobación de P&C.",
+    "respuesta": "Como líder, para asignar un aumento en el ciclo de mérito tenés que seguir estos pasos:\n\n1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo** [1].\n2. Revisá el presupuesto asignado y la elegibilidad de cada persona [1].\n3. Cargá el porcentaje o monto propuesto [1].\n4. Agregá una justificación breve considerando desempeño, banda y riesgo de retención [1]. Recordá que no podés superar el presupuesto del equipo [1].\n5. Enviá la propuesta a **Calibración**, donde P&C revisará y aprobará [1].\n\nNo prometas aumentos antes de la aprobación [2]. Si necesitás un caso urgente fuera del presupuesto, debés pedir una excepción a P&C mediante un ticket [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.821,
+    "contextos": [
+      "[1] Compensaciones: ciclo de mérito (líder) | Sección: Cómo asigno un aumento en el ciclo de mérito\n1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo**.\n2. Revisá el presupuesto asignado y la elegibilidad de cada persona.\n3. Cargá el porcentaje o monto propuesto.\n4. Agregá una justificación breve: desempeño, banda y riesgo de retención.\n5. Enviá a **Calibración**. P&C revisa y aprueba.\n\nEl sistema no te deja superar el presupuesto del equipo. Si el caso es urgente y queda fuera del presupuesto, se pide una excepción a P&C con un ticket. La excepción no está garantizada.",
+      "[2] Compensaciones: ciclo de mérito (líder) | Sección: Cómo funciona el ciclo de mérito\nEl ciclo tiene cuatro etapas: Personas & Cultura comunica el presupuesto, el líder propone los aumentos de su equipo, se hace la calibración entre líderes y P&C aprueba. Después Nómina ejecuta el cambio en la fecha de vigencia.\n\nEl líder no promete aumentos antes de la aprobación. Tampoco puede cambiar el salario por fuera del ciclo, salvo una excepción aprobada por P&C.",
+      "[3] Compensaciones: ciclo de mérito (líder) | Sección: General\nEsta guía es para líderes. Explica cómo proponer aumentos dentro del ciclo de mérito y cómo preparar la conversación con el equipo.",
+      "[4] Compensaciones: ciclo de mérito (líder) | Sección: Calibración y conversación\nLa calibración compara propuestas entre equipos para evitar sesgos. El líder participa con su persona partner. Después de la aprobación, Workday genera la carta de aumento y la fecha de vigencia.\n\nPara preparar la conversación, usá **Compensaciones > Resumen de compensación**. Mirá la banda, la posición actual y el cambio propuesto. Explicá el criterio y evitá comparar con otras personas.",
+      "[5] Compensaciones: ciclo de mérito (líder) | Sección: Qué no puedo hacer desde mi perfil\nNo puedo cambiar el salario fuera del ciclo, no puedo ver el presupuesto de otros equipos y no puedo aprobar mi propio aumento. Tampoco puedo modificar la banda del puesto: eso es de P&C."
+    ],
+    "fuentes": [
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "Cómo asigno un aumento en el ciclo de mérito",
+        "chunk_index": 2,
+        "score": 0.032787,
+        "similitud": 0.821,
+        "extracto": "1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo**. 2. Revisá el presupuesto asignado y la elegibilidad de cada persona. 3. Cargá el porcentaje o monto propuesto. 4. Agregá una justificación breve: desempeño, banda y riesgo de retención. 5. ..."
+      },
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "Cómo funciona el ciclo de mérito",
+        "chunk_index": 1,
+        "score": 0.032258,
+        "similitud": 0.7918,
+        "extracto": "El ciclo tiene cuatro etapas: Personas & Cultura comunica el presupuesto, el líder propone los aumentos de su equipo, se hace la calibración entre líderes y P&C aprueba. Después Nómina ejecuta el cambio en la fecha de vigencia. El líder no promete aumentos ant..."
+      },
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.031746,
+        "similitud": 0.7616,
+        "extracto": "Esta guía es para líderes. Explica cómo proponer aumentos dentro del ciclo de mérito y cómo preparar la conversación con el equipo."
+      },
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "Calibración y conversación",
+        "chunk_index": 3,
+        "score": 0.03101,
+        "similitud": 0.7456,
+        "extracto": "La calibración compara propuestas entre equipos para evitar sesgos. El líder participa con su persona partner. Después de la aprobación, Workday genera la carta de aumento y la fecha de vigencia. Para preparar la conversación, usá **Compensaciones > Resumen de..."
+      },
+      {
+        "archivo": "05-compensaciones-lider.md",
+        "titulo": "Compensaciones: ciclo de mérito (líder)",
+        "modulo": "compensaciones",
+        "perfil": "lider",
+        "seccion": "Qué no puedo hacer desde mi perfil",
+        "chunk_index": 4,
+        "score": 0.03101,
+        "similitud": 0.7277,
+        "extracto": "No puedo cambiar el salario fuera del ciclo, no puedo ver el presupuesto de otros equipos y no puedo aprobar mi propio aumento. Tampoco puedo modificar la banda del puesto: eso es de P&C."
+      }
+    ],
+    "latencia_s": 1.96,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "l3",
+    "perfil": "lider",
+    "modo": "vectorial",
+    "pregunta": "¿Qué pasa si no apruebo una solicitud en tres días hábiles?",
+    "answerable": true,
+    "ground_truth": "Workday escala la solicitud a la persona partner de Personas & Cultura. El líder sigue viendo la solicitud en la bandeja y puede aprobarla.",
+    "respuesta": "El acuerdo de servicio interno es responder en tres días hábiles [1]. Si no aprobás la solicitud en ese plazo, Workday la escala automáticamente a la persona partner de Personas & Cultura [1]. De todas formas, vas a seguir viendo la solicitud en la bandeja y vas a poder aprobarla igual [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.7138,
+    "contextos": [
+      "[1] Ausencias: aprobación y equipo (líder) | Sección: Cómo funciona el proceso de vacaciones para mi equipo\nLa persona colaboradora crea la solicitud en Workday, el líder la revisa y la aprueba o rechaza, y recién ahí se descuenta el saldo. El líder no carga la solicitud por la persona colaboradora salvo una excepción autorizada por Personas & Cultura.\n\nPara aprobar, entrá a **Workday > Equipo > Ausencias > Bandeja de aprobaciones**. Vas a ver las solicitudes pendientes con el saldo, las fechas y el calendario del equipo. Revisá que no haya superposición con otras ausencias y que el equipo tenga cobertura suficiente. Después elegí **Aprobar** o **Rechazar** y dejá un comentario. El comentario lo ve la persona colaboradora.\n\nEl acuerdo de servicio interno es responder en **3 días hábiles**. Si la solicitud no se aprueba en ese plazo, Workday la escala automáticamente a la persona partner de Personas & Cultura. El líder sigue viendo la solicitud en la bandeja y puede aprobarla igual.",
+      "[2] Ausencias: aprobación y equipo (líder) | Sección: Reglas que tengo que mirar\n- **Cobertura mínima:** el equipo no debería quedar sin cobertura en un mismo turno.\n- **Fechas bloqueadas:** algunas áreas tienen períodos de cierre. Workday muestra una advertencia, no siempre bloquea.\n- **Arrastre de días:** si la persona colaboradora pide días de un período anterior, puede requerir aprobación de P&C.\n- **Excepciones:** no las resuelvo por Workday. Abro un ticket a Personas & Cultura con el caso.",
+      "[3] Ausencias: aprobación y equipo (líder) | Sección: Cómo apruebo una solicitud de vacaciones\n1. Abrí **Bandeja de aprobaciones**.\n2. Filtrá por **Vacaciones UY (AUS-VAC-UY)**.\n3. Revisá el saldo y el calendario del equipo.\n4. Aprobá o rechazá con un comentario claro.\n5. Si falta información, usá **Devolver** en lugar de rechazar.\n\nNo puedo aprobar mi propia ausencia. Si necesito vacaciones, la solicitud la aprueba mi líder o la persona partner de P&C.",
+      "[4] Ausencias: aprobación y equipo (líder) | Sección: Delegación y ausencias del líder\nSi voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar saldos ni planes.\n\nLa delegación no reemplaza la aprobación de P&C para excepciones. Si el caso requiere una regla especial, se deriva a la persona partner.",
+      "[5] Ausencias: aprobación y equipo (líder) | Sección: General\nEsta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba."
+    ],
+    "fuentes": [
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Cómo funciona el proceso de vacaciones para mi equipo",
+        "chunk_index": 1,
+        "score": 0.713812,
+        "similitud": 0.7138,
+        "extracto": "La persona colaboradora crea la solicitud en Workday, el líder la revisa y la aprueba o rechaza, y recién ahí se descuenta el saldo. El líder no carga la solicitud por la persona colaboradora salvo una excepción autorizada por Personas & Cultura. Para aprobar,..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Reglas que tengo que mirar",
+        "chunk_index": 4,
+        "score": 0.682952,
+        "similitud": 0.683,
+        "extracto": "- **Cobertura mínima:** el equipo no debería quedar sin cobertura en un mismo turno. - **Fechas bloqueadas:** algunas áreas tienen períodos de cierre. Workday muestra una advertencia, no siempre bloquea. - **Arrastre de días:** si la persona colaboradora pide ..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Cómo apruebo una solicitud de vacaciones",
+        "chunk_index": 2,
+        "score": 0.670716,
+        "similitud": 0.6707,
+        "extracto": "1. Abrí **Bandeja de aprobaciones**. 2. Filtrá por **Vacaciones UY (AUS-VAC-UY)**. 3. Revisá el saldo y el calendario del equipo. 4. Aprobá o rechazá con un comentario claro. 5. Si falta información, usá **Devolver** en lugar de rechazar. No puedo aprobar mi p..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Delegación y ausencias del líder",
+        "chunk_index": 3,
+        "score": 0.65777,
+        "similitud": 0.6578,
+        "extracto": "Si voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar ..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.650735,
+        "similitud": 0.6507,
+        "extracto": "Esta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba."
+      }
+    ],
+    "latencia_s": 1.11,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "l3",
+    "perfil": "lider",
+    "modo": "hibrido",
+    "pregunta": "¿Qué pasa si no apruebo una solicitud en tres días hábiles?",
+    "answerable": true,
+    "ground_truth": "Workday escala la solicitud a la persona partner de Personas & Cultura. El líder sigue viendo la solicitud en la bandeja y puede aprobarla.",
+    "respuesta": "Si no aprobás la solicitud en el plazo de 3 días hábiles (que es el acuerdo de servicio interno), Workday la escala automáticamente a la persona partner de Personas & Cultura [1]. \n\nDe todas formas, la solicitud sigue apareciendo en tu bandeja y vas a poder aprobarla igual [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.7138,
+    "contextos": [
+      "[1] Ausencias: aprobación y equipo (líder) | Sección: Cómo funciona el proceso de vacaciones para mi equipo\nLa persona colaboradora crea la solicitud en Workday, el líder la revisa y la aprueba o rechaza, y recién ahí se descuenta el saldo. El líder no carga la solicitud por la persona colaboradora salvo una excepción autorizada por Personas & Cultura.\n\nPara aprobar, entrá a **Workday > Equipo > Ausencias > Bandeja de aprobaciones**. Vas a ver las solicitudes pendientes con el saldo, las fechas y el calendario del equipo. Revisá que no haya superposición con otras ausencias y que el equipo tenga cobertura suficiente. Después elegí **Aprobar** o **Rechazar** y dejá un comentario. El comentario lo ve la persona colaboradora.\n\nEl acuerdo de servicio interno es responder en **3 días hábiles**. Si la solicitud no se aprueba en ese plazo, Workday la escala automáticamente a la persona partner de Personas & Cultura. El líder sigue viendo la solicitud en la bandeja y puede aprobarla igual.",
+      "[2] Ausencias: aprobación y equipo (líder) | Sección: Reglas que tengo que mirar\n- **Cobertura mínima:** el equipo no debería quedar sin cobertura en un mismo turno.\n- **Fechas bloqueadas:** algunas áreas tienen períodos de cierre. Workday muestra una advertencia, no siempre bloquea.\n- **Arrastre de días:** si la persona colaboradora pide días de un período anterior, puede requerir aprobación de P&C.\n- **Excepciones:** no las resuelvo por Workday. Abro un ticket a Personas & Cultura con el caso.",
+      "[3] Ausencias: aprobación y equipo (líder) | Sección: Cómo apruebo una solicitud de vacaciones\n1. Abrí **Bandeja de aprobaciones**.\n2. Filtrá por **Vacaciones UY (AUS-VAC-UY)**.\n3. Revisá el saldo y el calendario del equipo.\n4. Aprobá o rechazá con un comentario claro.\n5. Si falta información, usá **Devolver** en lugar de rechazar.\n\nNo puedo aprobar mi propia ausencia. Si necesito vacaciones, la solicitud la aprueba mi líder o la persona partner de P&C.",
+      "[4] Ausencias: aprobación y equipo (líder) | Sección: General\nEsta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba.",
+      "[5] Ausencias: aprobación y equipo (líder) | Sección: Delegación y ausencias del líder\nSi voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar saldos ni planes.\n\nLa delegación no reemplaza la aprobación de P&C para excepciones. Si el caso requiere una regla especial, se deriva a la persona partner."
+    ],
+    "fuentes": [
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Cómo funciona el proceso de vacaciones para mi equipo",
+        "chunk_index": 1,
+        "score": 0.032787,
+        "similitud": 0.7138,
+        "extracto": "La persona colaboradora crea la solicitud en Workday, el líder la revisa y la aprueba o rechaza, y recién ahí se descuenta el saldo. El líder no carga la solicitud por la persona colaboradora salvo una excepción autorizada por Personas & Cultura. Para aprobar,..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Reglas que tengo que mirar",
+        "chunk_index": 4,
+        "score": 0.032002,
+        "similitud": 0.683,
+        "extracto": "- **Cobertura mínima:** el equipo no debería quedar sin cobertura en un mismo turno. - **Fechas bloqueadas:** algunas áreas tienen períodos de cierre. Workday muestra una advertencia, no siempre bloquea. - **Arrastre de días:** si la persona colaboradora pide ..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Cómo apruebo una solicitud de vacaciones",
+        "chunk_index": 2,
+        "score": 0.032002,
+        "similitud": 0.6707,
+        "extracto": "1. Abrí **Bandeja de aprobaciones**. 2. Filtrá por **Vacaciones UY (AUS-VAC-UY)**. 3. Revisá el saldo y el calendario del equipo. 4. Aprobá o rechazá con un comentario claro. 5. Si falta información, usá **Devolver** en lugar de rechazar. No puedo aprobar mi p..."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.030536,
+        "similitud": 0.6507,
+        "extracto": "Esta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba."
+      },
+      {
+        "archivo": "02-ausencias-lider.md",
+        "titulo": "Ausencias: aprobación y equipo (líder)",
+        "modulo": "ausencias",
+        "perfil": "lider",
+        "seccion": "Delegación y ausencias del líder",
+        "chunk_index": 3,
+        "score": 0.030331,
+        "similitud": 0.6578,
+        "extracto": "Si voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar ..."
+      }
+    ],
+    "latencia_s": 0.89,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "p1",
+    "perfil": "partner",
+    "modo": "vectorial",
+    "pregunta": "¿Cómo configuro un plan de ausencias para Uruguay?",
+    "answerable": true,
+    "ground_truth": "Workday > Configuración de ausencias > Planes > Crear plan. Definir país, elegibilidad, acumulación, tope, arrastre y aprobación; probar y fijar fecha de vigencia.",
+    "respuesta": "Para configurar un plan de ausencias para Uruguay, seguí estos pasos:\n\n1. Entrá a **Workday > Configuración de ausencias > Planes > Crear plan** [1].\n2. Completá los siguientes datos:\n   - **País:** Uruguay [1].\n   - **Tipo de ausencia:** Vacaciones [1].\n   - **Elegibilidad:** población o grupo de puestos [1].\n   - **Acumulación:** días por mes o año, y fecha de inicio [1].\n   - **Tope:** máximo de días acumulables [1].\n   - **Arrastre:** cantidad de días que pasan al período siguiente y fecha límite [1].\n   - **Aprobación:** líder directo y delegado [1].\n3. Usá **Probar plan** con una persona de prueba para verificar saldo inicial, acumulación y tope [1].\n4. Fijá la **fecha de vigencia** y activá el plan [1]. \n\nRecordá que los planes con movimientos no se borran, sino que se inactivan [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.8254,
+    "contextos": [
+      "[1] Ausencias: planes y auditoría (partner) | Sección: Cómo configuro un plan de ausencias para Uruguay\nEntrá a **Workday > Configuración de ausencias > Planes > Crear plan**. Completá:\n\n- **País:** Uruguay.\n- **Tipo de ausencia:** Vacaciones.\n- **Elegibilidad:** población o grupo de puestos al que aplica.\n- **Acumulación:** días por mes o por año, y desde qué fecha.\n- **Tope:** máximo de días acumulables.\n- **Arrastre:** cuántos días pasan al período siguiente y hasta cuándo.\n- **Aprobación:** líder directo y delegado.\n\nAntes de activar, usá **Probar plan** con una persona de prueba. Revisá que el saldo inicial, la acumulación y el tope den el resultado esperado. Después fijá la **fecha de vigencia** y activá. Un plan no se borra si tiene movimientos: se inactiva.",
+      "[2] Ausencias: planes y auditoría (partner) | Sección: General\nEsta guía es para personas partner de Personas & Cultura. Explica cómo configurar planes de ausencia, revisar excepciones y cerrar el período.",
+      "[3] Ausencias: planes y auditoría (partner) | Sección: Cómo funciona el proceso de vacaciones a nivel país\nPersonas & Cultura define el plan de ausencias, Workday acumula el saldo según las reglas del plan, la persona colaboradora solicita, el líder aprueba y P&C audita las excepciones. El partner no aprueba solicitudes individuales: eso es del líder.",
+      "[4] Ausencias: planes y auditoría (partner) | Sección: Auditoría y cierre\nCada mes, antes del cierre, revisá:\n\n- Solicitudes aprobadas sin saldo suficiente.\n- Ajustes manuales del período.\n- Planes con acumulación negativa.\n- Personas con saldo por encima del tope.\n\nEl reporte se descarga desde **Workday > Reportes > Ausencias por período**. Si hay diferencias, se corrigen antes del cierre de nómina. El cierre se registra en **Configuración de ausencias > Cierres**.",
+      "[5] Ausencias: planes y auditoría (partner) | Sección: Ajustes de saldo y excepciones\nLos ajustes se hacen en **Workday > Ausencias > Ajuste de saldo**. Siempre hay que cargar un motivo y el número de ticket. Los motivos válidos son: corrección de acumulación, ingreso tardío, egreso, convenio y error de carga.\n\nNo se ajusta un saldo por pedido verbal. Si el líder pide una excepción, tiene que existir un ticket aprobado por P&C. El ajuste queda en el historial de auditoría con usuario, fecha y motivo."
+    ],
+    "fuentes": [
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "Cómo configuro un plan de ausencias para Uruguay",
+        "chunk_index": 2,
+        "score": 0.825442,
+        "similitud": 0.8254,
+        "extracto": "Entrá a **Workday > Configuración de ausencias > Planes > Crear plan**. Completá: - **País:** Uruguay. - **Tipo de ausencia:** Vacaciones. - **Elegibilidad:** población o grupo de puestos al que aplica. - **Acumulación:** días por mes o por año, y desde qué fe..."
+      },
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.71798,
+        "similitud": 0.718,
+        "extracto": "Esta guía es para personas partner de Personas & Cultura. Explica cómo configurar planes de ausencia, revisar excepciones y cerrar el período."
+      },
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "Cómo funciona el proceso de vacaciones a nivel país",
+        "chunk_index": 1,
+        "score": 0.710611,
+        "similitud": 0.7106,
+        "extracto": "Personas & Cultura define el plan de ausencias, Workday acumula el saldo según las reglas del plan, la persona colaboradora solicita, el líder aprueba y P&C audita las excepciones. El partner no aprueba solicitudes individuales: eso es del líder."
+      },
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "Auditoría y cierre",
+        "chunk_index": 4,
+        "score": 0.69049,
+        "similitud": 0.6905,
+        "extracto": "Cada mes, antes del cierre, revisá: - Solicitudes aprobadas sin saldo suficiente. - Ajustes manuales del período. - Planes con acumulación negativa. - Personas con saldo por encima del tope. El reporte se descarga desde **Workday > Reportes > Ausencias por per..."
+      },
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "Ajustes de saldo y excepciones",
+        "chunk_index": 3,
+        "score": 0.679356,
+        "similitud": 0.6794,
+        "extracto": "Los ajustes se hacen en **Workday > Ausencias > Ajuste de saldo**. Siempre hay que cargar un motivo y el número de ticket. Los motivos válidos son: corrección de acumulación, ingreso tardío, egreso, convenio y error de carga. No se ajusta un saldo por pedido v..."
+      }
+    ],
+    "latencia_s": 1.35,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "p1",
+    "perfil": "partner",
+    "modo": "hibrido",
+    "pregunta": "¿Cómo configuro un plan de ausencias para Uruguay?",
+    "answerable": true,
+    "ground_truth": "Workday > Configuración de ausencias > Planes > Crear plan. Definir país, elegibilidad, acumulación, tope, arrastre y aprobación; probar y fijar fecha de vigencia.",
+    "respuesta": "Para configurar un plan de ausencias para Uruguay, seguí estos pasos:\n\n1. Ingresá a **Workday > Configuración de ausencias > Planes > Crear plan** [1].\n2. Completá los campos requeridos:\n   - **País:** Uruguay [1].\n   - **Tipo de ausencia:** Vacaciones [1].\n   - **Elegibilidad:** población o grupo de puestos al que aplica [1].\n   - **Acumulación:** días por mes o por año, y fecha de inicio [1].\n   - **Tope:** máximo de días acumulables [1].\n   - **Arrastre:** cantidad de días que pasan al período siguiente y su límite [1].\n   - **Aprobación:** líder directo y delegado [1].\n3. Antes de activar, utilizá **Probar plan** con una persona de prueba para verificar saldo inicial, acumulación y tope [1].\n4. Definí la **fecha de vigencia** y activá el plan [1]. Recordá que los planes con movimientos no se borran, sino que se inactivan [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.8254,
+    "contextos": [
+      "[1] Ausencias: planes y auditoría (partner) | Sección: Cómo configuro un plan de ausencias para Uruguay\nEntrá a **Workday > Configuración de ausencias > Planes > Crear plan**. Completá:\n\n- **País:** Uruguay.\n- **Tipo de ausencia:** Vacaciones.\n- **Elegibilidad:** población o grupo de puestos al que aplica.\n- **Acumulación:** días por mes o por año, y desde qué fecha.\n- **Tope:** máximo de días acumulables.\n- **Arrastre:** cuántos días pasan al período siguiente y hasta cuándo.\n- **Aprobación:** líder directo y delegado.\n\nAntes de activar, usá **Probar plan** con una persona de prueba. Revisá que el saldo inicial, la acumulación y el tope den el resultado esperado. Después fijá la **fecha de vigencia** y activá. Un plan no se borra si tiene movimientos: se inactiva.",
+      "[2] Ausencias: planes y auditoría (partner) | Sección: General\nEsta guía es para personas partner de Personas & Cultura. Explica cómo configurar planes de ausencia, revisar excepciones y cerrar el período.",
+      "[3] Ausencias: planes y auditoría (partner) | Sección: Auditoría y cierre\nCada mes, antes del cierre, revisá:\n\n- Solicitudes aprobadas sin saldo suficiente.\n- Ajustes manuales del período.\n- Planes con acumulación negativa.\n- Personas con saldo por encima del tope.\n\nEl reporte se descarga desde **Workday > Reportes > Ausencias por período**. Si hay diferencias, se corrigen antes del cierre de nómina. El cierre se registra en **Configuración de ausencias > Cierres**.",
+      "[4] Ausencias: planes y auditoría (partner) | Sección: Cómo funciona el proceso de vacaciones a nivel país\nPersonas & Cultura define el plan de ausencias, Workday acumula el saldo según las reglas del plan, la persona colaboradora solicita, el líder aprueba y P&C audita las excepciones. El partner no aprueba solicitudes individuales: eso es del líder.",
+      "[5] Ausencias: planes y auditoría (partner) | Sección: Ajustes de saldo y excepciones\nLos ajustes se hacen en **Workday > Ausencias > Ajuste de saldo**. Siempre hay que cargar un motivo y el número de ticket. Los motivos válidos son: corrección de acumulación, ingreso tardío, egreso, convenio y error de carga.\n\nNo se ajusta un saldo por pedido verbal. Si el líder pide una excepción, tiene que existir un ticket aprobado por P&C. El ajuste queda en el historial de auditoría con usuario, fecha y motivo."
+    ],
+    "fuentes": [
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "Cómo configuro un plan de ausencias para Uruguay",
+        "chunk_index": 2,
+        "score": 0.032787,
+        "similitud": 0.8254,
+        "extracto": "Entrá a **Workday > Configuración de ausencias > Planes > Crear plan**. Completá: - **País:** Uruguay. - **Tipo de ausencia:** Vacaciones. - **Elegibilidad:** población o grupo de puestos al que aplica. - **Acumulación:** días por mes o por año, y desde qué fe..."
+      },
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.032002,
+        "similitud": 0.718,
+        "extracto": "Esta guía es para personas partner de Personas & Cultura. Explica cómo configurar planes de ausencia, revisar excepciones y cerrar el período."
+      },
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "Auditoría y cierre",
+        "chunk_index": 4,
+        "score": 0.031754,
+        "similitud": 0.6905,
+        "extracto": "Cada mes, antes del cierre, revisá: - Solicitudes aprobadas sin saldo suficiente. - Ajustes manuales del período. - Planes con acumulación negativa. - Personas con saldo por encima del tope. El reporte se descarga desde **Workday > Reportes > Ausencias por per..."
+      },
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "Cómo funciona el proceso de vacaciones a nivel país",
+        "chunk_index": 1,
+        "score": 0.031498,
+        "similitud": 0.7106,
+        "extracto": "Personas & Cultura define el plan de ausencias, Workday acumula el saldo según las reglas del plan, la persona colaboradora solicita, el líder aprueba y P&C audita las excepciones. El partner no aprueba solicitudes individuales: eso es del líder."
+      },
+      {
+        "archivo": "03-ausencias-partner.md",
+        "titulo": "Ausencias: planes y auditoría (partner)",
+        "modulo": "ausencias",
+        "perfil": "partner",
+        "seccion": "Ajustes de saldo y excepciones",
+        "chunk_index": 3,
+        "score": 0.030769,
+        "similitud": 0.6794,
+        "extracto": "Los ajustes se hacen en **Workday > Ausencias > Ajuste de saldo**. Siempre hay que cargar un motivo y el número de ticket. Los motivos válidos son: corrección de acumulación, ingreso tardío, egreso, convenio y error de carga. No se ajusta un saldo por pedido v..."
+      }
+    ],
+    "latencia_s": 1.55,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "p2",
+    "perfil": "partner",
+    "modo": "vectorial",
+    "pregunta": "¿Qué documentación es obligatoria para crear una requisición?",
+    "answerable": true,
+    "ground_truth": "Descripción del puesto, aprobación de headcount y presupuesto, banda salarial, justificación y plantilla de oferta vigente.",
+    "respuesta": "Para crear una requisición en Workday, la documentación obligatoria es la siguiente:\n\n- Descripción del puesto actualizada [1].\n- Aprobación de headcount y presupuesto [1].\n- Banda salarial aprobada [1].\n- Justificación del reemplazo o del puesto nuevo [1].\n- Plantilla de oferta vigente para el país [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.7627,
+    "contextos": [
+      "[1] Reclutamiento: requisiciones y ofertas (partner) | Sección: Documentación obligatoria\nPara crear una requisición necesitás:\n\n- Descripción del puesto actualizada.\n- Aprobación de headcount y presupuesto.\n- Banda salarial aprobada.\n- Justificación del reemplazo o del puesto nuevo.\n- Plantilla de oferta vigente para el país.\n\nLa oferta se arma con la plantilla aprobada. No se usan cartas libres ni se prometen beneficios que no estén en el plan. El background check requiere consentimiento firmado de la persona candidata.",
+      "[2] Reclutamiento: requisiciones y ofertas (partner) | Sección: Cómo creo una requisición\nEntrá a **Workday > Reclutamiento > Crear requisición**. Completá el puesto, el país, la banda salarial, el headcount y la justificación. Agregá a los aprobadores: líder, finanzas del área y P&C. Guardá como borrador y después enviá a aprobación.\n\nUna requisición sin aprobación de headcount y presupuesto no se publica. El plazo interno para la primera revisión es de **5 días hábiles**.",
+      "[3] Reclutamiento: requisiciones y ofertas (partner) | Sección: General\nEsta guía es para personas partner de Personas & Cultura. Explica cómo crear una requisición, qué documentación es obligatoria y cómo cerrar el proceso.",
+      "[4] Reclutamiento: requisiciones y ofertas (partner) | Sección: Cómo cierro una requisición\nSe puede cerrar como **Cubierta**, **Cancelada** o **En espera**. Antes de cerrar, cargá la disposición de todas las personas candidatas. Una requisición cerrada no se reabre: se crea una nueva.",
+      "[5] Reclutamiento: requisiciones y ofertas (partner) | Sección: Cómo funciona el pipeline\nEl pipeline tiene etapas: screening, entrevistas, decisión y oferta. El líder decide a quién contratar; P&C coordina las entrevistas, valida la banda y emite la oferta. La persona candidata recibe la propuesta desde Workday.\n\nSi la persona candidata rechaza la oferta, se registra el motivo en la etapa **Oferta**. No se reabre la requisición sin una nueva aprobación."
+    ],
+    "fuentes": [
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "Documentación obligatoria",
+        "chunk_index": 2,
+        "score": 0.762685,
+        "similitud": 0.7627,
+        "extracto": "Para crear una requisición necesitás: - Descripción del puesto actualizada. - Aprobación de headcount y presupuesto. - Banda salarial aprobada. - Justificación del reemplazo o del puesto nuevo. - Plantilla de oferta vigente para el país. La oferta se arma con ..."
+      },
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "Cómo creo una requisición",
+        "chunk_index": 1,
+        "score": 0.742823,
+        "similitud": 0.7428,
+        "extracto": "Entrá a **Workday > Reclutamiento > Crear requisición**. Completá el puesto, el país, la banda salarial, el headcount y la justificación. Agregá a los aprobadores: líder, finanzas del área y P&C. Guardá como borrador y después enviá a aprobación. Una requisici..."
+      },
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.713068,
+        "similitud": 0.7131,
+        "extracto": "Esta guía es para personas partner de Personas & Cultura. Explica cómo crear una requisición, qué documentación es obligatoria y cómo cerrar el proceso."
+      },
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "Cómo cierro una requisición",
+        "chunk_index": 4,
+        "score": 0.646803,
+        "similitud": 0.6468,
+        "extracto": "Se puede cerrar como **Cubierta**, **Cancelada** o **En espera**. Antes de cerrar, cargá la disposición de todas las personas candidatas. Una requisición cerrada no se reabre: se crea una nueva."
+      },
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "Cómo funciona el pipeline",
+        "chunk_index": 3,
+        "score": 0.628058,
+        "similitud": 0.6281,
+        "extracto": "El pipeline tiene etapas: screening, entrevistas, decisión y oferta. El líder decide a quién contratar; P&C coordina las entrevistas, valida la banda y emite la oferta. La persona candidata recibe la propuesta desde Workday. Si la persona candidata rechaza la ..."
+      }
+    ],
+    "latencia_s": 0.85,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 1.0
+    }
+  },
+  {
+    "id": "p2",
+    "perfil": "partner",
+    "modo": "hibrido",
+    "pregunta": "¿Qué documentación es obligatoria para crear una requisición?",
+    "answerable": true,
+    "ground_truth": "Descripción del puesto, aprobación de headcount y presupuesto, banda salarial, justificación y plantilla de oferta vigente.",
+    "respuesta": "Para crear una requisición, la documentación y requisitos obligatorios son:\n\n* Descripción del puesto actualizada [2].\n* Aprobación de headcount y presupuesto [2].\n* Banda salarial aprobada [2].\n* Justificación del reemplazo o del puesto nuevo [2].\n* Plantilla de oferta vigente para el país [2].\n\nRecordá que una requisición sin la aprobación de headcount y presupuesto no se publica [1].",
+    "decision": "responder",
+    "mejor_similitud": 0.7627,
+    "contextos": [
+      "[1] Reclutamiento: requisiciones y ofertas (partner) | Sección: Cómo creo una requisición\nEntrá a **Workday > Reclutamiento > Crear requisición**. Completá el puesto, el país, la banda salarial, el headcount y la justificación. Agregá a los aprobadores: líder, finanzas del área y P&C. Guardá como borrador y después enviá a aprobación.\n\nUna requisición sin aprobación de headcount y presupuesto no se publica. El plazo interno para la primera revisión es de **5 días hábiles**.",
+      "[2] Reclutamiento: requisiciones y ofertas (partner) | Sección: Documentación obligatoria\nPara crear una requisición necesitás:\n\n- Descripción del puesto actualizada.\n- Aprobación de headcount y presupuesto.\n- Banda salarial aprobada.\n- Justificación del reemplazo o del puesto nuevo.\n- Plantilla de oferta vigente para el país.\n\nLa oferta se arma con la plantilla aprobada. No se usan cartas libres ni se prometen beneficios que no estén en el plan. El background check requiere consentimiento firmado de la persona candidata.",
+      "[3] Reclutamiento: requisiciones y ofertas (partner) | Sección: General\nEsta guía es para personas partner de Personas & Cultura. Explica cómo crear una requisición, qué documentación es obligatoria y cómo cerrar el proceso.",
+      "[4] Reclutamiento: requisiciones y ofertas (partner) | Sección: Cómo cierro una requisición\nSe puede cerrar como **Cubierta**, **Cancelada** o **En espera**. Antes de cerrar, cargá la disposición de todas las personas candidatas. Una requisición cerrada no se reabre: se crea una nueva.",
+      "[5] Reclutamiento: requisiciones y ofertas (partner) | Sección: Cómo funciona el pipeline\nEl pipeline tiene etapas: screening, entrevistas, decisión y oferta. El líder decide a quién contratar; P&C coordina las entrevistas, valida la banda y emite la oferta. La persona candidata recibe la propuesta desde Workday.\n\nSi la persona candidata rechaza la oferta, se registra el motivo en la etapa **Oferta**. No se reabre la requisición sin una nueva aprobación."
+    ],
+    "fuentes": [
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "Cómo creo una requisición",
+        "chunk_index": 1,
+        "score": 0.032522,
+        "similitud": 0.7428,
+        "extracto": "Entrá a **Workday > Reclutamiento > Crear requisición**. Completá el puesto, el país, la banda salarial, el headcount y la justificación. Agregá a los aprobadores: líder, finanzas del área y P&C. Guardá como borrador y después enviá a aprobación. Una requisici..."
+      },
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "Documentación obligatoria",
+        "chunk_index": 2,
+        "score": 0.032266,
+        "similitud": 0.7627,
+        "extracto": "Para crear una requisición necesitás: - Descripción del puesto actualizada. - Aprobación de headcount y presupuesto. - Banda salarial aprobada. - Justificación del reemplazo o del puesto nuevo. - Plantilla de oferta vigente para el país. La oferta se arma con ..."
+      },
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "General",
+        "chunk_index": 0,
+        "score": 0.032002,
+        "similitud": 0.7131,
+        "extracto": "Esta guía es para personas partner de Personas & Cultura. Explica cómo crear una requisición, qué documentación es obligatoria y cómo cerrar el proceso."
+      },
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "Cómo cierro una requisición",
+        "chunk_index": 4,
+        "score": 0.03125,
+        "similitud": 0.6468,
+        "extracto": "Se puede cerrar como **Cubierta**, **Cancelada** o **En espera**. Antes de cerrar, cargá la disposición de todas las personas candidatas. Una requisición cerrada no se reabre: se crea una nueva."
+      },
+      {
+        "archivo": "06-reclutamiento-partner.md",
+        "titulo": "Reclutamiento: requisiciones y ofertas (partner)",
+        "modulo": "reclutamiento",
+        "perfil": "partner",
+        "seccion": "Cómo funciona el pipeline",
+        "chunk_index": 3,
+        "score": 0.030769,
+        "similitud": 0.6281,
+        "extracto": "El pipeline tiene etapas: screening, entrevistas, decisión y oferta. El líder decide a quién contratar; P&C coordina las entrevistas, valida la banda y emite la oferta. La persona candidata recibe la propuesta desde Workday. Si la persona candidata rechaza la ..."
+      }
+    ],
+    "latencia_s": 0.93,
+    "metricas": {
+      "faithfulness": 1.0,
+      "context_precision": 0.5
+    }
+  },
+  {
+    "id": "x1",
+    "perfil": "colaborador",
+    "modo": "vectorial",
+    "pregunta": "¿Cómo solicito una tarjeta corporativa?",
+    "answerable": false,
+    "ground_truth": "No está en las guías.",
+    "respuesta": "No encontré esa información en las guías disponibles para tu perfil. Podés consultar a Personas & Cultura para que te derive al equipo correcto.",
+    "decision": "no_se",
+    "mejor_similitud": 0.603,
+    "contextos": [
+      "[1] Ausencias: solicitud y saldo (colaborador) | Sección: Cómo funciona el proceso de vacaciones\nEl proceso tiene tres pasos: la persona colaboradora arma la solicitud, el líder la aprueba y Workday descuenta el saldo. Vos solo ves y usás tu propio saldo; no podés aprobar solicitudes de otras personas.\n\nPara solicitar vacaciones, entrá a **Workday > Menú > Ausencias > Solicitar ausencia**. Elegí el tipo **Vacaciones UY (AUS-VAC-UY)**, indicá la fecha de inicio y de fin, agregá un comentario si querés y presioná **Enviar**. La solicitud queda en estado **Pendiente de aprobación** y le llega una notificación a tu líder.\n\nEl saldo disponible se consulta en **Workday > Menú > Ausencias > Saldo de ausencias**. Si el saldo es menor a los días pedidos, Workday bloquea el envío. En ese caso no fuerces la solicitud: hablá con tu líder o abrí un ticket a Personas & Cultura.",
+      "[2] Talento: perfil, objetivos y evaluación | Sección: Cómo cargo mis objetivos\nEntrá a **Workday > Talento > Objetivos > Agregar objetivo**. Escribí el objetivo, el resultado esperado, el peso y la fecha de cierre. Alinealo con los objetivos del equipo. El líder revisa y aprueba.\n\nSe recomienda tener entre 3 y 5 objetivos. Un objetivo sin resultado esperado no se puede calificar. Si el objetivo cambia durante el año, se actualiza con una nota, no se borra.",
+      "[3] Ausencias: solicitud y saldo (colaborador) | Sección: Licencias y justificativos\n- **Licencia médica:** elegí **Licencia médica UY**, cargá el certificado en PDF y enviá la solicitud dentro de las **48 horas** del inicio.\n- **Licencia por estudio:** adjuntá el comprobante de examen o curso. El líder valida la fecha.\n- **Licencia por duelo:** no requiere documento, pero Personas & Cultura puede pedir respaldo después.\n\nLos documentos se adjuntan en la misma solicitud, en la sección **Adjuntos**. No mandes certificados por correo si ya los cargaste en Workday.",
+      "[4] Ausencias: solicitud y saldo (colaborador) | Sección: General\nEsta guía es para personas colaboradoras. Explica cómo pedir vacaciones y licencias, y qué hacer si Workday muestra un error.",
+      "[5] Seguridad y acceso a Workday | Sección: Roles y accesos\nEl rol define qué ves en Workday. Un colaborador ve su perfil, sus ausencias y su compensación. Un líder ve además su equipo. Un partner de P&C ve configuración y reportes.\n\nPara pedir un acceso nuevo, abrí un ticket con el rol y la justificación. El líder aprueba y P&C valida los roles sensibles. Los accesos temporales tienen fecha de fin y se revisan cada trimestre."
+    ],
+    "fuentes": [],
+    "latencia_s": 0.02,
+    "metricas": {},
+    "abstencion_ok": true,
+    "abstencion_texto_ok": true
+  },
+  {
+    "id": "x1",
+    "perfil": "colaborador",
+    "modo": "hibrido",
+    "pregunta": "¿Cómo solicito una tarjeta corporativa?",
+    "answerable": false,
+    "ground_truth": "No está en las guías.",
+    "respuesta": "No encontré esa información en las guías disponibles para tu perfil. Podés consultar a Personas & Cultura para que te derive al equipo correcto.",
+    "decision": "no_se",
+    "mejor_similitud": 0.603,
+    "contextos": [
+      "[1] Ausencias: solicitud y saldo (colaborador) | Sección: Cómo funciona el proceso de vacaciones\nEl proceso tiene tres pasos: la persona colaboradora arma la solicitud, el líder la aprueba y Workday descuenta el saldo. Vos solo ves y usás tu propio saldo; no podés aprobar solicitudes de otras personas.\n\nPara solicitar vacaciones, entrá a **Workday > Menú > Ausencias > Solicitar ausencia**. Elegí el tipo **Vacaciones UY (AUS-VAC-UY)**, indicá la fecha de inicio y de fin, agregá un comentario si querés y presioná **Enviar**. La solicitud queda en estado **Pendiente de aprobación** y le llega una notificación a tu líder.\n\nEl saldo disponible se consulta en **Workday > Menú > Ausencias > Saldo de ausencias**. Si el saldo es menor a los días pedidos, Workday bloquea el envío. En ese caso no fuerces la solicitud: hablá con tu líder o abrí un ticket a Personas & Cultura.",
+      "[2] Talento: perfil, objetivos y evaluación | Sección: Cómo cargo mis objetivos\nEntrá a **Workday > Talento > Objetivos > Agregar objetivo**. Escribí el objetivo, el resultado esperado, el peso y la fecha de cierre. Alinealo con los objetivos del equipo. El líder revisa y aprueba.\n\nSe recomienda tener entre 3 y 5 objetivos. Un objetivo sin resultado esperado no se puede calificar. Si el objetivo cambia durante el año, se actualiza con una nota, no se borra.",
+      "[3] Seguridad y acceso a Workday | Sección: Cómo ingreso a Workday\nEntrá a **workday.megalabs.local** y usá el botón **Iniciar sesión con SSO**. Ingresás con tu correo corporativo y el segundo factor (MFA). Workday no tiene una contraseña propia: la clave es la de la cuenta corporativa.\n\nSi el SSO no abre, probá con Chrome o Edge actualizado, sin extensiones raras. Si el problema sigue, abrí un ticket a **Seguridad > Accesos**.",
+      "[4] Ausencias: solicitud y saldo (colaborador) | Sección: General\nEsta guía es para personas colaboradoras. Explica cómo pedir vacaciones y licencias, y qué hacer si Workday muestra un error.",
+      "[5] Talento: perfil, objetivos y evaluación | Sección: General\nEsta guía aplica a todos los perfiles. Explica cómo mantener el perfil, cargar objetivos y participar del ciclo de desempeño."
+    ],
+    "fuentes": [],
+    "latencia_s": 0.01,
+    "metricas": {},
+    "abstencion_ok": true,
+    "abstencion_texto_ok": true
+  },
+  {
+    "id": "x2",
+    "perfil": "lider",
+    "modo": "vectorial",
+    "pregunta": "¿Cuál es la política de viáticos para viajes internacionales?",
+    "answerable": false,
+    "ground_truth": "No está en las guías.",
+    "respuesta": "No encontré esa información en las guías disponibles para tu perfil. Podés consultar a Personas & Cultura para que te derive al equipo correcto.",
+    "decision": "no_se",
+    "mejor_similitud": 0.5848,
+    "contextos": [
+      "[1] Ausencias: aprobación y equipo (líder) | Sección: Reglas que tengo que mirar\n- **Cobertura mínima:** el equipo no debería quedar sin cobertura en un mismo turno.\n- **Fechas bloqueadas:** algunas áreas tienen períodos de cierre. Workday muestra una advertencia, no siempre bloquea.\n- **Arrastre de días:** si la persona colaboradora pide días de un período anterior, puede requerir aprobación de P&C.\n- **Excepciones:** no las resuelvo por Workday. Abro un ticket a Personas & Cultura con el caso.",
+      "[2] Compensaciones: ciclo de mérito (líder) | Sección: Cómo asigno un aumento en el ciclo de mérito\n1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo**.\n2. Revisá el presupuesto asignado y la elegibilidad de cada persona.\n3. Cargá el porcentaje o monto propuesto.\n4. Agregá una justificación breve: desempeño, banda y riesgo de retención.\n5. Enviá a **Calibración**. P&C revisa y aprueba.\n\nEl sistema no te deja superar el presupuesto del equipo. Si el caso es urgente y queda fuera del presupuesto, se pide una excepción a P&C con un ticket. La excepción no está garantizada.",
+      "[3] Ausencias: aprobación y equipo (líder) | Sección: Delegación y ausencias del líder\nSi voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar saldos ni planes.\n\nLa delegación no reemplaza la aprobación de P&C para excepciones. Si el caso requiere una regla especial, se deriva a la persona partner.",
+      "[4] Compensaciones: ciclo de mérito (líder) | Sección: General\nEsta guía es para líderes. Explica cómo proponer aumentos dentro del ciclo de mérito y cómo preparar la conversación con el equipo.",
+      "[5] Ausencias: aprobación y equipo (líder) | Sección: General\nEsta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba."
+    ],
+    "fuentes": [],
+    "latencia_s": 0.01,
+    "metricas": {},
+    "abstencion_ok": true,
+    "abstencion_texto_ok": true
+  },
+  {
+    "id": "x2",
+    "perfil": "lider",
+    "modo": "hibrido",
+    "pregunta": "¿Cuál es la política de viáticos para viajes internacionales?",
+    "answerable": false,
+    "ground_truth": "No está en las guías.",
+    "respuesta": "No encontré esa información en las guías disponibles para tu perfil. Podés consultar a Personas & Cultura para que te derive al equipo correcto.",
+    "decision": "no_se",
+    "mejor_similitud": 0.5848,
+    "contextos": [
+      "[1] Ausencias: aprobación y equipo (líder) | Sección: Reglas que tengo que mirar\n- **Cobertura mínima:** el equipo no debería quedar sin cobertura en un mismo turno.\n- **Fechas bloqueadas:** algunas áreas tienen períodos de cierre. Workday muestra una advertencia, no siempre bloquea.\n- **Arrastre de días:** si la persona colaboradora pide días de un período anterior, puede requerir aprobación de P&C.\n- **Excepciones:** no las resuelvo por Workday. Abro un ticket a Personas & Cultura con el caso.",
+      "[2] Compensaciones: ciclo de mérito (líder) | Sección: Cómo asigno un aumento en el ciclo de mérito\n1. Entrá a **Workday > Compensaciones > Ciclo de mérito > Mi equipo**.\n2. Revisá el presupuesto asignado y la elegibilidad de cada persona.\n3. Cargá el porcentaje o monto propuesto.\n4. Agregá una justificación breve: desempeño, banda y riesgo de retención.\n5. Enviá a **Calibración**. P&C revisa y aprueba.\n\nEl sistema no te deja superar el presupuesto del equipo. Si el caso es urgente y queda fuera del presupuesto, se pide una excepción a P&C con un ticket. La excepción no está garantizada.",
+      "[3] Ausencias: aprobación y equipo (líder) | Sección: Delegación y ausencias del líder\nSi voy a estar ausente, puedo delegar la aprobación en **Workday > Mi equipo > Configuración de delegaciones**. La delegación tiene fecha de inicio y fin, y queda registrada en el historial. El delegado recibe las solicitudes pendientes, pero no puede cambiar saldos ni planes.\n\nLa delegación no reemplaza la aprobación de P&C para excepciones. Si el caso requiere una regla especial, se deriva a la persona partner.",
+      "[4] Compensaciones: ciclo de mérito (líder) | Sección: General\nEsta guía es para líderes. Explica cómo proponer aumentos dentro del ciclo de mérito y cómo preparar la conversación con el equipo.",
+      "[5] Ausencias: aprobación y equipo (líder) | Sección: General\nEsta guía es para líderes de equipo. Explica cómo aprobar ausencias, delegar la aprobación y qué hacer cuando una solicitud se traba."
+    ],
+    "fuentes": [],
+    "latencia_s": 0.01,
+    "metricas": {},
+    "abstencion_ok": true,
+    "abstencion_texto_ok": true
+  }
+]

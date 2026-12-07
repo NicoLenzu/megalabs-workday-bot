@@ -1,0 +1,14 @@
+.env
+.venv
+__pycache__
+*.pyc
+.cache
+cache
+_inspect
+informe
+eval/results
+docs/*.pdf
+*.log
+body*.json
+j.json
+README.md

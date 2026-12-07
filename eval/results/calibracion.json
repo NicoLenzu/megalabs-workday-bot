@@ -1,0 +1,202 @@
+[
+  {
+    "perfil": "colaborador",
+    "pregunta": "¿Cómo funciona el proceso de vacaciones?",
+    "esperado": "responde",
+    "mejor_sim": 0.7878,
+    "decision": "responde",
+    "top": "01-ausencias-colaborador.md / Cómo funciona el proceso de vacaciones",
+    "n_vector": 20,
+    "n_fts": 14
+  },
+  {
+    "perfil": "lider",
+    "pregunta": "¿Cómo funciona el proceso de vacaciones?",
+    "esperado": "responde",
+    "mejor_sim": 0.7592,
+    "decision": "responde",
+    "top": "02-ausencias-lider.md / Cómo apruebo una solicitud de vacaciones",
+    "n_vector": 20,
+    "n_fts": 13
+  },
+  {
+    "perfil": "partner",
+    "pregunta": "¿Cómo funciona el proceso de vacaciones?",
+    "esperado": "responde",
+    "mejor_sim": 0.754,
+    "decision": "responde",
+    "top": "03-ausencias-partner.md / Cómo funciona el proceso de vacaciones a nivel país",
+    "n_vector": 20,
+    "n_fts": 14
+  },
+  {
+    "perfil": "colaborador",
+    "pregunta": "¿Cómo solicito vacaciones en Workday y qué código de ausencia tengo que elegir?",
+    "esperado": "responde",
+    "mejor_sim": 0.7871,
+    "decision": "responde",
+    "top": "01-ausencias-colaborador.md / Cómo funciona el proceso de vacaciones",
+    "n_vector": 20,
+    "n_fts": 17
+  },
+  {
+    "perfil": "colaborador",
+    "pregunta": "¿Dónde encuentro mi recibo de sueldo y cuántos meses puedo consultar?",
+    "esperado": "responde",
+    "mejor_sim": 0.7746,
+    "decision": "responde",
+    "top": "04-compensaciones-colaborador.md / Dónde veo mi recibo de sueldo",
+    "n_vector": 20,
+    "n_fts": 9
+  },
+  {
+    "perfil": "colaborador",
+    "pregunta": "¿Qué hago si no estoy de acuerdo con mi evaluación de desempeño?",
+    "esperado": "responde",
+    "mejor_sim": 0.7502,
+    "decision": "responde",
+    "top": "07-talento-todos.md / Cómo funciona la evaluación de desempeño",
+    "n_vector": 20,
+    "n_fts": 6
+  },
+  {
+    "perfil": "lider",
+    "pregunta": "¿Cómo apruebo una solicitud de vacaciones de alguien de mi equipo?",
+    "esperado": "responde",
+    "mejor_sim": 0.7954,
+    "decision": "responde",
+    "top": "02-ausencias-lider.md / Cómo apruebo una solicitud de vacaciones",
+    "n_vector": 20,
+    "n_fts": 19
+  },
+  {
+    "perfil": "lider",
+    "pregunta": "¿Cómo asigno un aumento en el ciclo de mérito?",
+    "esperado": "responde",
+    "mejor_sim": 0.821,
+    "decision": "responde",
+    "top": "05-compensaciones-lider.md / Cómo asigno un aumento en el ciclo de mérito",
+    "n_vector": 20,
+    "n_fts": 15
+  },
+  {
+    "perfil": "lider",
+    "pregunta": "¿Qué pasa si no apruebo una solicitud en tres días hábiles?",
+    "esperado": "responde",
+    "mejor_sim": 0.7138,
+    "decision": "responde",
+    "top": "02-ausencias-lider.md / Cómo funciona el proceso de vacaciones para mi equipo",
+    "n_vector": 20,
+    "n_fts": 9
+  },
+  {
+    "perfil": "partner",
+    "pregunta": "¿Cómo configuro un plan de ausencias para Uruguay?",
+    "esperado": "responde",
+    "mejor_sim": 0.8254,
+    "decision": "responde",
+    "top": "03-ausencias-partner.md / Cómo configuro un plan de ausencias para Uruguay",
+    "n_vector": 20,
+    "n_fts": 20
+  },
+  {
+    "perfil": "partner",
+    "pregunta": "¿Qué documentación es obligatoria para crear una requisición?",
+    "esperado": "responde",
+    "mejor_sim": 0.7627,
+    "decision": "responde",
+    "top": "06-reclutamiento-partner.md / Cómo creo una requisición",
+    "n_vector": 20,
+    "n_fts": 8
+  },
+  {
+    "perfil": "todos",
+    "pregunta": "¿Cómo ingreso a Workday con MFA?",
+    "esperado": "responde",
+    "mejor_sim": 0.7822,
+    "decision": "responde",
+    "top": "08-seguridad-todos.md / Cómo ingreso a Workday",
+    "n_vector": 12,
+    "n_fts": 8
+  },
+  {
+    "perfil": "colaborador",
+    "pregunta": "¿Cómo solicito una tarjeta corporativa?",
+    "esperado": "no_se",
+    "mejor_sim": 0.603,
+    "decision": "no_se",
+    "top": "01-ausencias-colaborador.md / Cómo funciona el proceso de vacaciones",
+    "n_vector": 20,
+    "n_fts": 12
+  },
+  {
+    "perfil": "lider",
+    "pregunta": "¿Cuál es la política de viáticos para viajes internacionales?",
+    "esperado": "no_se",
+    "mejor_sim": 0.5848,
+    "decision": "no_se",
+    "top": "02-ausencias-lider.md / Reglas que tengo que mirar",
+    "n_vector": 20,
+    "n_fts": 0
+  },
+  {
+    "perfil": "colaborador",
+    "pregunta": "¿Cuántos días de licencia por paternidad corresponden?",
+    "esperado": "no_se",
+    "mejor_sim": 0.6187,
+    "decision": "no_se",
+    "top": "01-ausencias-colaborador.md / Licencias y justificativos",
+    "n_vector": 20,
+    "n_fts": 7
+  },
+  {
+    "perfil": "lider",
+    "pregunta": "¿Cómo pido el reembolso de un curso de inglés?",
+    "esperado": "no_se",
+    "mejor_sim": 0.5234,
+    "decision": "no_se",
+    "top": "08-seguridad-todos.md / General",
+    "n_vector": 20,
+    "n_fts": 13
+  },
+  {
+    "perfil": "partner",
+    "pregunta": "¿Cuál es el procedimiento para despedir a alguien?",
+    "esperado": "no_se",
+    "mejor_sim": 0.6224,
+    "decision": "no_se",
+    "top": "07-talento-todos.md / Cómo funciona la evaluación de desempeño",
+    "n_vector": 20,
+    "n_fts": 0
+  },
+  {
+    "perfil": "colaborador",
+    "pregunta": "¿Cómo reservo una sala de reuniones?",
+    "esperado": "no_se",
+    "mejor_sim": 0.595,
+    "decision": "no_se",
+    "top": "01-ausencias-colaborador.md / Cómo funciona el proceso de vacaciones",
+    "n_vector": 20,
+    "n_fts": 11
+  },
+  {
+    "perfil": "lider",
+    "pregunta": "¿Cómo cambio la banda salarial de un puesto?",
+    "esperado": "no_se",
+    "mejor_sim": 0.7334,
+    "decision": "responde",
+    "top": "05-compensaciones-lider.md / Qué no puedo hacer desde mi perfil",
+    "n_vector": 20,
+    "n_fts": 20
+  },
+  {
+    "perfil": "partner",
+    "pregunta": "¿Cómo se integra Workday con SAP?",
+    "esperado": "no_se",
+    "mejor_sim": 0.6476,
+    "decision": "no_se",
+    "top": "08-seguridad-todos.md / General",
+    "n_vector": 20,
+    "n_fts": 14
+  }
+]
